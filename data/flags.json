@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-28T15:00:01.925Z",
+  "generated": "2026-11-29T15:00:32.196Z",
   "palette": [
     "red",
     "white",
@@ -200,7 +200,7 @@
     {
       "qid": "Q12990",
       "name": "flag of Belgium",
-      "count": 189,
+      "count": 190,
       "file": "Flag of Belgium (civil).svg",
       "isFlagEntity": true,
       "colors": [
@@ -999,7 +999,7 @@
     {
       "qid": "Q42537",
       "name": "flag of the United States of America",
-      "count": 18716,
+      "count": 18724,
       "file": "Flag of the United States (DDD-F-416E specifications).svg",
       "isFlagEntity": true,
       "colors": [
@@ -1120,7 +1120,7 @@
     {
       "qid": "Q43192",
       "name": "flag of France",
-      "count": 2453,
+      "count": 2454,
       "file": "Flag of France.svg",
       "isFlagEntity": true,
       "colors": [
@@ -1693,7 +1693,7 @@
     {
       "qid": "Q80110",
       "name": "flag of Canada",
-      "count": 1120,
+      "count": 1122,
       "file": "Flag of Canada (Pantone).svg",
       "isFlagEntity": true,
       "colors": [
@@ -4259,7 +4259,7 @@
     {
       "qid": "Q131147",
       "name": "flag of China",
-      "count": 1133,
+      "count": 1134,
       "file": "Flag of the People's Republic of China.svg",
       "isFlagEntity": true,
       "colors": [
@@ -4751,7 +4751,7 @@
     {
       "qid": "Q134885",
       "name": "flag of Thailand",
-      "count": 185,
+      "count": 186,
       "file": "Flag of Thailand.svg",
       "isFlagEntity": true,
       "colors": [
@@ -15387,7 +15387,7 @@
       "name": "Kroaz Du",
       "count": 1,
       "file": "Kroaz Du.svg",
-      "isFlagEntity": false,
+      "isFlagEntity": true,
       "colors": [
         "black",
         "white"
@@ -15701,7 +15701,7 @@
     {
       "qid": "Q1463762",
       "name": "National League of Families POW/MIA flag",
-      "count": 813,
+      "count": 814,
       "file": "United States POW-MIA flag.svg",
       "isFlagEntity": true,
       "colors": [
@@ -19565,7 +19565,7 @@
     {
       "qid": "Q3039109",
       "name": "flag and coat of arms of Normandy",
-      "count": 49,
+      "count": 51,
       "file": "Flag of Normandie.svg",
       "isFlagEntity": true,
       "colors": [
@@ -21829,7 +21829,7 @@
     {
       "qid": "Q5456894",
       "name": "flag of the United States Air Force",
-      "count": 110,
+      "count": 111,
       "file": "Flag of the United States Air Force.svg",
       "isFlagEntity": true,
       "colors": [
@@ -21873,7 +21873,7 @@
     {
       "qid": "Q5456895",
       "name": "flag of the United States Coast Guard",
-      "count": 118,
+      "count": 119,
       "file": "Flag of the United States Coast Guard.svg",
       "isFlagEntity": true,
       "colors": [
@@ -21912,7 +21912,7 @@
     {
       "qid": "Q5456897",
       "name": "flag of the United States Marine Corps",
-      "count": 142,
+      "count": 143,
       "file": "Flag of the United States Marine Corps.svg",
       "isFlagEntity": true,
       "colors": [
@@ -21951,7 +21951,7 @@
     {
       "qid": "Q5456898",
       "name": "flag of the United States Army",
-      "count": 131,
+      "count": 132,
       "file": "Flag of the United States Army.svg",
       "isFlagEntity": true,
       "colors": [
@@ -21994,7 +21994,7 @@
     {
       "qid": "Q5456899",
       "name": "flag of the United States Navy",
-      "count": 119,
+      "count": 120,
       "file": "Flag of the United States Navy.svg",
       "isFlagEntity": true,
       "colors": [
@@ -22456,7 +22456,7 @@
       "name": "Royal Canadian Air Force Ensign",
       "count": 2,
       "file": "Air Force Ensign of Canada.svg",
-      "isFlagEntity": false,
+      "isFlagEntity": true,
       "colors": [
         "darkblue",
         "gray",
@@ -28834,7 +28834,7 @@
     {
       "qid": "Q96912183",
       "name": "flag of the United States Merchant Marine",
-      "count": 9,
+      "count": 10,
       "file": "United States Merchant Marine.jpg",
       "isFlagEntity": true,
       "colors": [

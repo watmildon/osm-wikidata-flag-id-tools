@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-10T14:17:41.897Z",
+  "generated": "2026-11-29T15:00:32.091Z",
   "suggestions": [
     {
       "bad_qid": "Q30",
@@ -154,6 +154,13 @@
       "count": 1,
       "suggested_qid": "Q614534",
       "suggested_name": "flag of Tartu"
+    },
+    {
+      "bad_qid": "Q14118",
+      "bad_name": "Savoy",
+      "count": 1,
+      "suggested_qid": "Q16630001",
+      "suggested_name": "flag of Savoy"
     },
     {
       "bad_qid": "Q15499",
