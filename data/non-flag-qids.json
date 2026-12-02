@@ -692,7 +692,7 @@
   {
     "qid": "Q277017",
     "name": "Bensenville",
-    "count": 1,
+    "count": 2,
     "file": "Bensenville Downtown 2017 01.jpg"
   },
   {
@@ -742,12 +742,6 @@
     "name": "Yauco",
     "count": 2,
     "file": "2nd Plaza in Yauco.JPG"
-  },
-  {
-    "qid": "Q386961",
-    "name": "Des Plaines",
-    "count": 1,
-    "file": "Des Plaines, IL.jpg"
   },
   {
     "qid": "Q391071",
@@ -962,7 +956,7 @@
   {
     "qid": "Q592576",
     "name": "United States Department of Veterans Affairs",
-    "count": 1,
+    "count": 4,
     "file": "Veterans Administration Building - Washington, D.C.jpg"
   },
   {
@@ -1186,12 +1180,6 @@
     "name": "Skokie",
     "count": 2,
     "file": "Skokie, Illinois.jpg"
-  },
-  {
-    "qid": "Q995793",
-    "name": "Mount Prospect",
-    "count": 2,
-    "file": "Hampton Inn & Suites Chicago-Mt. Prospect (5).jpg"
   },
   {
     "qid": "Q997132",
@@ -1556,7 +1544,7 @@
   {
     "qid": "Q2668483",
     "name": "Lansing",
-    "count": 3,
+    "count": 1,
     "file": "Downtown Lansing.jpg"
   },
   {
@@ -2138,12 +2126,6 @@
   {
     "qid": "Q117427799",
     "name": "Q117427799",
-    "count": 1,
-    "file": null
-  },
-  {
-    "qid": "Q117840218",
-    "name": "United States Veterans Administration",
     "count": 1,
     "file": null
   },

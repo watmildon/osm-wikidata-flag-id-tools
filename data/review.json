@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-29T15:00:32.091Z",
+  "generated": "2026-12-02T01:08:34.906Z",
   "suggestions": [
     {
       "bad_qid": "Q30",
@@ -310,13 +310,6 @@
       "suggested_name": "flag of Yauco"
     },
     {
-      "bad_qid": "Q386961",
-      "bad_name": "Des Plaines",
-      "count": 1,
-      "suggested_qid": "Q140002996",
-      "suggested_name": "flag of Des Plaines"
-    },
-    {
       "bad_qid": "Q474489",
       "bad_name": "Cunit",
       "count": 2,
@@ -408,13 +401,6 @@
       "suggested_name": "flag of Río Grande"
     },
     {
-      "bad_qid": "Q995793",
-      "bad_name": "Mount Prospect",
-      "count": 2,
-      "suggested_qid": "Q140002984",
-      "suggested_name": "flag of Mount Prospect"
-    },
-    {
       "bad_qid": "Q1141173",
       "bad_name": "Marriott International",
       "count": 1,
@@ -447,7 +433,7 @@
     {
       "bad_qid": "Q2668483",
       "bad_name": "Lansing",
-      "count": 3,
+      "count": 1,
       "suggested_qid": "Q140002977",
       "suggested_name": "flag of Lansing"
     },

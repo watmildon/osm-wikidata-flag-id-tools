@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01T00:57:31.908Z",
+  "generated": "2026-12-02T01:08:39.649Z",
   "palette": [
     "red",
     "white",
@@ -999,7 +999,7 @@
     {
       "qid": "Q42537",
       "name": "flag of the United States of America",
-      "count": 18730,
+      "count": 18753,
       "file": "Flag of the United States (DDD-F-416E specifications).svg",
       "isFlagEntity": true,
       "colors": [
@@ -1120,7 +1120,7 @@
     {
       "qid": "Q43192",
       "name": "flag of France",
-      "count": 2455,
+      "count": 2457,
       "file": "Flag of France.svg",
       "isFlagEntity": true,
       "colors": [
@@ -1693,7 +1693,7 @@
     {
       "qid": "Q80110",
       "name": "flag of Canada",
-      "count": 1125,
+      "count": 1127,
       "file": "Flag of Canada (Pantone).svg",
       "isFlagEntity": true,
       "colors": [
@@ -2310,7 +2310,7 @@
     {
       "qid": "Q101472",
       "name": "flag of Indonesia",
-      "count": 235,
+      "count": 236,
       "file": "Flag of Indonesia.svg",
       "isFlagEntity": true,
       "colors": [
@@ -4220,7 +4220,7 @@
     {
       "qid": "Q130811",
       "name": "flag of Romania",
-      "count": 131,
+      "count": 132,
       "file": "Flag of Romania.svg",
       "isFlagEntity": true,
       "colors": [
@@ -4259,7 +4259,7 @@
     {
       "qid": "Q131147",
       "name": "flag of China",
-      "count": 1140,
+      "count": 1141,
       "file": "Flag of the People's Republic of China.svg",
       "isFlagEntity": true,
       "colors": [
@@ -4665,7 +4665,7 @@
     {
       "qid": "Q134627",
       "name": "flag of the Philippines",
-      "count": 1687,
+      "count": 1689,
       "file": "Flag of the Philippines.svg",
       "isFlagEntity": true,
       "colors": [
@@ -10315,7 +10315,7 @@
     {
       "qid": "Q285418",
       "name": "flag of Michigan",
-      "count": 54,
+      "count": 55,
       "file": "Flag of Michigan.svg",
       "isFlagEntity": true,
       "colors": [
@@ -12498,7 +12498,7 @@
     {
       "qid": "Q673117",
       "name": "flag of Indiana",
-      "count": 91,
+      "count": 92,
       "file": "Flag of Indiana.svg",
       "isFlagEntity": true,
       "colors": [
@@ -13438,7 +13438,7 @@
     {
       "qid": "Q752837",
       "name": "flag of Illinois",
-      "count": 421,
+      "count": 424,
       "file": "Flag of Illinois.svg",
       "isFlagEntity": true,
       "colors": [
@@ -15207,7 +15207,7 @@
     {
       "qid": "Q1402799",
       "name": "flag of Chicago",
-      "count": 420,
+      "count": 419,
       "file": "Flag of Chicago, Illinois.svg",
       "isFlagEntity": true,
       "colors": [
@@ -15701,7 +15701,7 @@
     {
       "qid": "Q1463762",
       "name": "National League of Families POW/MIA flag",
-      "count": 814,
+      "count": 818,
       "file": "United States POW-MIA flag.svg",
       "isFlagEntity": true,
       "colors": [
@@ -27077,7 +27077,7 @@
     {
       "qid": "Q74484535",
       "name": "flag of Bangsamoro",
-      "count": 92,
+      "count": 93,
       "file": "Flag of Bangsamoro.svg",
       "isFlagEntity": true,
       "colors": [
@@ -37803,6 +37803,24 @@
       "description": "A blue field with the New Zealand ensign in the canton — Union Jack and four red stars of the Southern Cross — and a white badge in the fly showing the entwined NZP monogram within a wreath, topped by a crown."
     },
     {
+      "qid": "Q119500097",
+      "name": "flag of the United States Customs Service",
+      "count": 1,
+      "file": "Flag of the United States Customs Service.svg",
+      "wdImageProperty": "P18",
+      "reverseFile": null,
+      "isFlagEntity": true,
+      "colors": [],
+      "wdColors": [],
+      "icons": [],
+      "shape": "rectangle",
+      "flagType": null,
+      "flagName": "United States Customs Service",
+      "flagTypeSample": null,
+      "extraTags": {},
+      "aliases": []
+    },
+    {
       "qid": "Q119631640",
       "name": "Paralympic flag",
       "count": 0,
@@ -39418,7 +39436,7 @@
     {
       "qid": "Q140002970",
       "name": "flag of Rosemont",
-      "count": 6,
+      "count": 11,
       "file": "Flag of Rosemont, Illinois.svg",
       "wdImageProperty": "P18",
       "reverseFile": null,
@@ -39463,6 +39481,24 @@
       "description": "A red field with a white castle of three crenellated towers centered, the device of the U.S. Army Corps of Engineers; the hoist and fly edges are trimmed with a fringe."
     },
     {
+      "qid": "Q140002977",
+      "name": "flag of Lansing",
+      "count": 2,
+      "file": "Flag of Lansing, Illinois.svg",
+      "wdImageProperty": "P18",
+      "reverseFile": null,
+      "isFlagEntity": true,
+      "colors": [],
+      "wdColors": [],
+      "icons": [],
+      "shape": "rectangle",
+      "flagType": null,
+      "flagName": "Lansing",
+      "flagTypeSample": null,
+      "extraTags": {},
+      "aliases": []
+    },
+    {
       "qid": "Q140002980",
       "name": "flag of Callao",
       "count": 1,
@@ -39476,6 +39512,24 @@
       "shape": "rectangle",
       "flagType": null,
       "flagName": "Callao",
+      "flagTypeSample": null,
+      "extraTags": {},
+      "aliases": []
+    },
+    {
+      "qid": "Q140002984",
+      "name": "flag of Mount Prospect",
+      "count": 2,
+      "file": "Flag of Mount Prospect, Illinois.png",
+      "wdImageProperty": "P18",
+      "reverseFile": null,
+      "isFlagEntity": true,
+      "colors": [],
+      "wdColors": [],
+      "icons": [],
+      "shape": "rectangle",
+      "flagType": null,
+      "flagName": "Mount Prospect",
       "flagTypeSample": null,
       "extraTags": {},
       "aliases": []
@@ -39503,6 +39557,24 @@
         "colors": 2
       },
       "description": "Divided vertically: yellow at the hoist bearing a black crowned eagle with red beak and claws, red at the fly bearing a yellow key."
+    },
+    {
+      "qid": "Q140002996",
+      "name": "flag of Des Plaines",
+      "count": 1,
+      "file": "Flag of Des Plaines, Illinois.svg",
+      "wdImageProperty": "P18",
+      "reverseFile": null,
+      "isFlagEntity": true,
+      "colors": [],
+      "wdColors": [],
+      "icons": [],
+      "shape": "rectangle",
+      "flagType": null,
+      "flagName": "Des Plaines",
+      "flagTypeSample": null,
+      "extraTags": {},
+      "aliases": []
     },
     {
       "qid": "Q140005435",
