@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02T01:08:39.649Z",
+  "generated": "2026-12-03T06:10:36.229Z",
   "palette": [
     "red",
     "white",
@@ -707,7 +707,7 @@
     {
       "qid": "Q33213",
       "name": "flag of Armenia",
-      "count": 53,
+      "count": 54,
       "file": "Flag of Armenia.svg",
       "isFlagEntity": true,
       "colors": [
@@ -999,7 +999,7 @@
     {
       "qid": "Q42537",
       "name": "flag of the United States of America",
-      "count": 18753,
+      "count": 18777,
       "file": "Flag of the United States (DDD-F-416E specifications).svg",
       "isFlagEntity": true,
       "colors": [
@@ -1120,7 +1120,7 @@
     {
       "qid": "Q43192",
       "name": "flag of France",
-      "count": 2457,
+      "count": 2459,
       "file": "Flag of France.svg",
       "isFlagEntity": true,
       "colors": [
@@ -3406,7 +3406,7 @@
     {
       "qid": "Q121688",
       "name": "flag of Spain",
-      "count": 417,
+      "count": 418,
       "file": "Flag of Spain.svg",
       "isFlagEntity": true,
       "colors": [
@@ -4220,7 +4220,7 @@
     {
       "qid": "Q130811",
       "name": "flag of Romania",
-      "count": 132,
+      "count": 131,
       "file": "Flag of Romania.svg",
       "isFlagEntity": true,
       "colors": [
@@ -4259,7 +4259,7 @@
     {
       "qid": "Q131147",
       "name": "flag of China",
-      "count": 1141,
+      "count": 1143,
       "file": "Flag of the People's Republic of China.svg",
       "isFlagEntity": true,
       "colors": [
@@ -4665,7 +4665,7 @@
     {
       "qid": "Q134627",
       "name": "flag of the Philippines",
-      "count": 1689,
+      "count": 1693,
       "file": "Flag of the Philippines.svg",
       "isFlagEntity": true,
       "colors": [
@@ -27077,7 +27077,7 @@
     {
       "qid": "Q74484535",
       "name": "flag of Bangsamoro",
-      "count": 93,
+      "count": 94,
       "file": "Flag of Bangsamoro.svg",
       "isFlagEntity": true,
       "colors": [
