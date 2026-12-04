@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03T06:10:36.229Z",
+  "generated": "2026-12-04T07:29:12.364Z",
   "palette": [
     "red",
     "white",
@@ -240,7 +240,7 @@
     {
       "qid": "Q16611",
       "name": "flag of Russia",
-      "count": 146,
+      "count": 147,
       "file": "Flag of Russia.svg",
       "isFlagEntity": true,
       "colors": [
@@ -961,7 +961,7 @@
     {
       "qid": "Q42436",
       "name": "flag of Poland",
-      "count": 759,
+      "count": 762,
       "file": "Flag of Poland.svg",
       "isFlagEntity": true,
       "colors": [
@@ -999,7 +999,7 @@
     {
       "qid": "Q42537",
       "name": "flag of the United States of America",
-      "count": 18777,
+      "count": 18783,
       "file": "Flag of the United States (DDD-F-416E specifications).svg",
       "isFlagEntity": true,
       "colors": [
@@ -1890,7 +1890,7 @@
     {
       "qid": "Q81676",
       "name": "flag of Australia",
-      "count": 355,
+      "count": 356,
       "file": "Flag of Australia (converted).svg",
       "isFlagEntity": true,
       "colors": [
@@ -3406,7 +3406,7 @@
     {
       "qid": "Q121688",
       "name": "flag of Spain",
-      "count": 418,
+      "count": 419,
       "file": "Flag of Spain.svg",
       "isFlagEntity": true,
       "colors": [
@@ -4665,7 +4665,7 @@
     {
       "qid": "Q134627",
       "name": "flag of the Philippines",
-      "count": 1693,
+      "count": 1699,
       "file": "Flag of the Philippines.svg",
       "isFlagEntity": true,
       "colors": [
@@ -18500,6 +18500,24 @@
       "reviews": {
         "colors": 1
       }
+    },
+    {
+      "qid": "Q2635547",
+      "name": "flag of Yaroslavl Oblast",
+      "count": 1,
+      "file": "Flag of Yaroslavl Oblast.svg",
+      "wdImageProperty": "P18",
+      "reverseFile": null,
+      "isFlagEntity": true,
+      "colors": [],
+      "wdColors": [],
+      "icons": [],
+      "shape": "rectangle",
+      "flagType": null,
+      "flagName": "Yaroslavl Oblast",
+      "flagTypeSample": null,
+      "extraTags": {},
+      "aliases": []
     },
     {
       "qid": "Q2635764",
