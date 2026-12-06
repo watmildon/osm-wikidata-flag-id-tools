@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05T15:15:52.523Z",
+  "generated": "2026-12-06T15:12:55.881Z",
   "palette": [
     "red",
     "white",
@@ -999,7 +999,7 @@
     {
       "qid": "Q42537",
       "name": "flag of the United States of America",
-      "count": 18798,
+      "count": 18803,
       "file": "Flag of the United States (DDD-F-416E specifications).svg",
       "isFlagEntity": true,
       "colors": [
@@ -1769,7 +1769,7 @@
     {
       "qid": "Q81471",
       "name": "flag of Estonia",
-      "count": 118,
+      "count": 119,
       "file": "Flag of Estonia.svg",
       "isFlagEntity": true,
       "colors": [
@@ -3406,7 +3406,7 @@
     {
       "qid": "Q121688",
       "name": "flag of Spain",
-      "count": 419,
+      "count": 420,
       "file": "Flag of Spain.svg",
       "isFlagEntity": true,
       "colors": [
@@ -3510,7 +3510,7 @@
     {
       "qid": "Q122482",
       "name": "flag of Europe",
-      "count": 1688,
+      "count": 1689,
       "file": "Flag of Europe.svg",
       "isFlagEntity": true,
       "colors": [
@@ -4751,7 +4751,7 @@
     {
       "qid": "Q134885",
       "name": "flag of Thailand",
-      "count": 186,
+      "count": 187,
       "file": "Flag of Thailand.svg",
       "isFlagEntity": true,
       "colors": [
@@ -10508,7 +10508,7 @@
     {
       "qid": "Q330517",
       "name": "flag of California",
-      "count": 377,
+      "count": 378,
       "file": "Flag of California.svg",
       "isFlagEntity": true,
       "colors": [
@@ -13860,7 +13860,7 @@
     {
       "qid": "Q828147",
       "name": "flag of Minnesota",
-      "count": 35,
+      "count": 36,
       "file": "Flag of Minnesota.svg",
       "isFlagEntity": true,
       "colors": [
@@ -14271,7 +14271,7 @@
     {
       "qid": "Q938601",
       "name": "flag of Galicia",
-      "count": 18,
+      "count": 19,
       "file": "Flag of Galicia.svg",
       "isFlagEntity": true,
       "colors": [
@@ -16164,7 +16164,7 @@
     {
       "qid": "Q1983397",
       "name": "flag of Moscow",
-      "count": 2,
+      "count": 6,
       "file": "Flag of Moscow, Russia.svg",
       "isFlagEntity": true,
       "colors": [
@@ -25611,7 +25611,7 @@
     {
       "qid": "Q64300176",
       "name": "McDonald's flag",
-      "count": 222,
+      "count": 223,
       "file": "Flag of the McDonald's Corporation (pre-2006).svg",
       "isFlagEntity": true,
       "colors": [
