@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08T01:13:31.148Z",
+  "generated": "2026-12-08T17:38:15.561Z",
   "palette": [
     "red",
     "white",
@@ -961,7 +961,7 @@
     {
       "qid": "Q42436",
       "name": "flag of Poland",
-      "count": 770,
+      "count": 771,
       "file": "Flag of Poland.svg",
       "isFlagEntity": true,
       "colors": [
@@ -999,7 +999,7 @@
     {
       "qid": "Q42537",
       "name": "flag of the United States of America",
-      "count": 18807,
+      "count": 18814,
       "file": "Flag of the United States (DDD-F-416E specifications).svg",
       "isFlagEntity": true,
       "colors": [
@@ -4176,7 +4176,7 @@
     {
       "qid": "Q130807",
       "name": "flag of Slovenia",
-      "count": 135,
+      "count": 136,
       "file": "Flag of Slovenia.svg",
       "isFlagEntity": true,
       "colors": [
@@ -4259,7 +4259,7 @@
     {
       "qid": "Q131147",
       "name": "flag of China",
-      "count": 1147,
+      "count": 1148,
       "file": "Flag of the People's Republic of China.svg",
       "isFlagEntity": true,
       "colors": [
@@ -4665,7 +4665,7 @@
     {
       "qid": "Q134627",
       "name": "flag of the Philippines",
-      "count": 1708,
+      "count": 1709,
       "file": "Flag of the Philippines.svg",
       "isFlagEntity": true,
       "colors": [
@@ -13202,7 +13202,7 @@
     {
       "qid": "Q752557",
       "name": "flag of Missouri",
-      "count": 42,
+      "count": 43,
       "file": "Flag of Missouri.svg",
       "isFlagEntity": true,
       "colors": [
