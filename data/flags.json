@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09T19:55:56.634Z",
+  "generated": "2026-12-10T12:54:03.516Z",
   "palette": [
     "red",
     "white",
@@ -999,7 +999,7 @@
     {
       "qid": "Q42537",
       "name": "flag of the United States of America",
-      "count": 18818,
+      "count": 18824,
       "file": "Flag of the United States (DDD-F-416E specifications).svg",
       "isFlagEntity": true,
       "colors": [
@@ -1120,7 +1120,7 @@
     {
       "qid": "Q43192",
       "name": "flag of France",
-      "count": 2460,
+      "count": 2461,
       "file": "Flag of France.svg",
       "isFlagEntity": true,
       "colors": [
@@ -1224,7 +1224,7 @@
     {
       "qid": "Q46008",
       "name": "flag of Laos",
-      "count": 10,
+      "count": 11,
       "file": "Flag of Laos.svg",
       "isFlagEntity": true,
       "colors": [
@@ -1376,7 +1376,7 @@
     {
       "qid": "Q48160",
       "name": "flag of Germany",
-      "count": 332,
+      "count": 333,
       "file": "Flag of Germany.svg",
       "isFlagEntity": true,
       "colors": [
@@ -4259,7 +4259,7 @@
     {
       "qid": "Q131147",
       "name": "flag of China",
-      "count": 1150,
+      "count": 1164,
       "file": "Flag of the People's Republic of China.svg",
       "isFlagEntity": true,
       "colors": [
@@ -5755,7 +5755,7 @@
     {
       "qid": "Q162033",
       "name": "flag of Bosnia and Herzegovina",
-      "count": 28,
+      "count": 29,
       "file": "Flag of Bosnia and Herzegovina.svg",
       "isFlagEntity": true,
       "colors": [
@@ -7053,7 +7053,7 @@
     {
       "qid": "Q168941",
       "name": "flag of Panama",
-      "count": 45,
+      "count": 46,
       "file": "Flag of Panama.svg",
       "isFlagEntity": true,
       "colors": [
@@ -10545,6 +10545,34 @@
         "icons": 3,
         "description": 1
       }
+    },
+    {
+      "qid": "Q336328",
+      "name": "flag of Christmas Island",
+      "count": 1,
+      "file": "Flag of Christmas Island.svg",
+      "wdImageProperty": "P18",
+      "reverseFile": null,
+      "isFlagEntity": true,
+      "colors": [
+        "blue",
+        "green",
+        "white",
+        "yellow"
+      ],
+      "wdColors": [
+        "blue",
+        "green",
+        "white",
+        "yellow"
+      ],
+      "icons": [],
+      "shape": "rectangle",
+      "flagType": null,
+      "flagName": "Christmas Island",
+      "flagTypeSample": null,
+      "extraTags": {},
+      "aliases": []
     },
     {
       "qid": "Q369833",
@@ -15701,7 +15729,7 @@
     {
       "qid": "Q1463762",
       "name": "National League of Families POW/MIA flag",
-      "count": 818,
+      "count": 821,
       "file": "United States POW-MIA flag.svg",
       "isFlagEntity": true,
       "colors": [
@@ -22090,7 +22118,7 @@
     {
       "qid": "Q5718490",
       "name": "flag of Chiriquí",
-      "count": 1,
+      "count": 5,
       "file": null,
       "isFlagEntity": true,
       "colors": [],
@@ -28647,7 +28675,7 @@
     {
       "qid": "Q96633914",
       "name": "“Progress” pride flag",
-      "count": 22,
+      "count": 23,
       "file": "LGBTQ+ rainbow flag Quasar \"Progress\" variant.svg",
       "isFlagEntity": true,
       "colors": [
@@ -29995,7 +30023,7 @@
     {
       "qid": "Q97501750",
       "name": "Homewood Suites flag",
-      "count": 2,
+      "count": 3,
       "file": null,
       "isFlagEntity": true,
       "colors": [
