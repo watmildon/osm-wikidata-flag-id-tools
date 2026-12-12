@@ -1,6 +1,13 @@
 {
-  "generated": "2026-12-02T01:08:34.906Z",
+  "generated": "2026-12-12T21:30:59.974Z",
   "suggestions": [
+    {
+      "bad_qid": "Q29",
+      "bad_name": "Spain",
+      "count": 1,
+      "suggested_qid": "Q121688",
+      "suggested_name": "flag of Spain"
+    },
     {
       "bad_qid": "Q30",
       "bad_name": "United States",
@@ -234,7 +241,7 @@
     },
     {
       "bad_qid": "Q95121",
-      "bad_name": "Binche",
+      "bad_name": "Q95121",
       "count": 1,
       "suggested_qid": "Q122460040",
       "suggested_name": "flag of Binche"

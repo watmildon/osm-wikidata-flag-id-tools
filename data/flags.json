@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T08:51:46.337Z",
+  "generated": "2026-12-12T21:31:00.134Z",
   "palette": [
     "red",
     "white",
@@ -999,7 +999,7 @@
     {
       "qid": "Q42537",
       "name": "flag of the United States of America",
-      "count": 18829,
+      "count": 18831,
       "file": "Flag of the United States (DDD-F-416E specifications).svg",
       "isFlagEntity": true,
       "colors": [
@@ -1082,7 +1082,7 @@
     {
       "qid": "Q43175",
       "name": "flag of Japan",
-      "count": 131,
+      "count": 132,
       "file": "Flag of Japan.svg",
       "isFlagEntity": true,
       "colors": [
@@ -4176,7 +4176,7 @@
     {
       "qid": "Q130807",
       "name": "flag of Slovenia",
-      "count": 141,
+      "count": 142,
       "file": "Flag of Slovenia.svg",
       "isFlagEntity": true,
       "colors": [
@@ -4259,7 +4259,7 @@
     {
       "qid": "Q131147",
       "name": "flag of China",
-      "count": 1164,
+      "count": 1168,
       "file": "Flag of the People's Republic of China.svg",
       "isFlagEntity": true,
       "colors": [
@@ -4665,7 +4665,7 @@
     {
       "qid": "Q134627",
       "name": "flag of the Philippines",
-      "count": 1712,
+      "count": 1713,
       "file": "Flag of the Philippines.svg",
       "isFlagEntity": true,
       "colors": [
@@ -5674,7 +5674,7 @@
     {
       "qid": "Q160872",
       "name": "flag of Chile",
-      "count": 449,
+      "count": 450,
       "file": "Flag of Chile.svg",
       "isFlagEntity": true,
       "colors": [
@@ -13230,7 +13230,7 @@
     {
       "qid": "Q752557",
       "name": "flag of Missouri",
-      "count": 43,
+      "count": 44,
       "file": "Flag of Missouri.svg",
       "isFlagEntity": true,
       "colors": [
@@ -30469,7 +30469,7 @@
     {
       "qid": "Q98055852",
       "name": "flag of the European Union",
-      "count": 402,
+      "count": 403,
       "file": "Flag of Europe.svg",
       "isFlagEntity": true,
       "colors": [
@@ -30735,7 +30735,7 @@
     {
       "qid": "Q98609686",
       "name": "Tino Rangatiratanga flag",
-      "count": 4,
+      "count": 5,
       "file": "Tino Rangatiratanga Maori Flag.svg",
       "isFlagEntity": true,
       "colors": [
