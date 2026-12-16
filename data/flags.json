@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T01:52:53.530Z",
+  "generated": "2026-12-16T16:40:32.014Z",
   "palette": [
     "red",
     "white",
@@ -592,7 +592,7 @@
     {
       "qid": "Q19427",
       "name": "flag of Oregon",
-      "count": 67,
+      "count": 68,
       "file": "Flag of Oregon.svg",
       "isFlagEntity": true,
       "colors": [
@@ -703,6 +703,30 @@
       "reviews": {
         "colors": 1
       }
+    },
+    {
+      "qid": "Q33037",
+      "name": "flag of Gibraltar",
+      "count": 1,
+      "file": "Flag of Gibraltar.svg",
+      "wdImageProperty": "P18",
+      "reverseFile": null,
+      "isFlagEntity": true,
+      "colors": [
+        "white",
+        "red"
+      ],
+      "wdColors": [
+        "white",
+        "red"
+      ],
+      "icons": [],
+      "shape": "rectangle",
+      "flagType": null,
+      "flagName": "Gibraltar",
+      "flagTypeSample": null,
+      "extraTags": {},
+      "aliases": []
     },
     {
       "qid": "Q33213",
@@ -999,7 +1023,7 @@
     {
       "qid": "Q42537",
       "name": "flag of the United States of America",
-      "count": 18849,
+      "count": 18863,
       "file": "Flag of the United States (DDD-F-416E specifications).svg",
       "isFlagEntity": true,
       "colors": [
@@ -1120,7 +1144,7 @@
     {
       "qid": "Q43192",
       "name": "flag of France",
-      "count": 2462,
+      "count": 2463,
       "file": "Flag of France.svg",
       "isFlagEntity": true,
       "colors": [
@@ -1693,7 +1717,7 @@
     {
       "qid": "Q80110",
       "name": "flag of Canada",
-      "count": 1131,
+      "count": 1132,
       "file": "Flag of Canada (Pantone).svg",
       "isFlagEntity": true,
       "colors": [
@@ -1890,7 +1914,7 @@
     {
       "qid": "Q81676",
       "name": "flag of Australia",
-      "count": 359,
+      "count": 361,
       "file": "Flag of Australia (converted).svg",
       "isFlagEntity": true,
       "colors": [
@@ -1933,7 +1957,7 @@
     {
       "qid": "Q81952",
       "name": "flag of Turkey",
-      "count": 319,
+      "count": 320,
       "file": "Flag of Turkey.svg",
       "isFlagEntity": true,
       "colors": [
@@ -2310,7 +2334,7 @@
     {
       "qid": "Q101472",
       "name": "flag of Indonesia",
-      "count": 238,
+      "count": 242,
       "file": "Flag of Indonesia.svg",
       "isFlagEntity": true,
       "colors": [
@@ -4665,7 +4689,7 @@
     {
       "qid": "Q134627",
       "name": "flag of the Philippines",
-      "count": 1716,
+      "count": 1719,
       "file": "Flag of the Philippines.svg",
       "isFlagEntity": true,
       "colors": [
@@ -4751,7 +4775,7 @@
     {
       "qid": "Q134885",
       "name": "flag of Thailand",
-      "count": 189,
+      "count": 190,
       "file": "Flag of Thailand.svg",
       "isFlagEntity": true,
       "colors": [
@@ -10508,7 +10532,7 @@
     {
       "qid": "Q330517",
       "name": "flag of California",
-      "count": 378,
+      "count": 380,
       "file": "Flag of California.svg",
       "isFlagEntity": true,
       "colors": [
@@ -14750,7 +14774,7 @@
     {
       "qid": "Q1122078",
       "name": "flag of Alberta",
-      "count": 39,
+      "count": 40,
       "file": "Flag of Alberta.svg",
       "isFlagEntity": true,
       "colors": [
@@ -15016,7 +15040,7 @@
     {
       "qid": "Q1285625",
       "name": "Australian Aboriginal flag",
-      "count": 89,
+      "count": 91,
       "file": "Australian Aboriginal Flag.svg",
       "isFlagEntity": true,
       "colors": [
@@ -15729,7 +15753,7 @@
     {
       "qid": "Q1463762",
       "name": "National League of Families POW/MIA flag",
-      "count": 823,
+      "count": 824,
       "file": "United States POW-MIA flag.svg",
       "isFlagEntity": true,
       "colors": [
@@ -39945,6 +39969,24 @@
       "shape": "rectangle",
       "flagType": null,
       "flagName": "Q142174128",
+      "flagTypeSample": null,
+      "extraTags": {},
+      "aliases": []
+    },
+    {
+      "qid": "Q142603197",
+      "name": "Flag of Lincoln, California",
+      "count": 1,
+      "file": "Flag of Lincoln, California.gif",
+      "wdImageProperty": "P18",
+      "reverseFile": null,
+      "isFlagEntity": true,
+      "colors": [],
+      "wdColors": [],
+      "icons": [],
+      "shape": "rectangle",
+      "flagType": null,
+      "flagName": "Lincoln, California",
       "flagTypeSample": null,
       "extraTags": {},
       "aliases": []
