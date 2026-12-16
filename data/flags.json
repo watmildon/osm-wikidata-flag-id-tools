@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-15T00:27:25.214Z",
+  "generated": "2026-12-16T01:52:53.530Z",
   "palette": [
     "red",
     "white",
@@ -999,7 +999,7 @@
     {
       "qid": "Q42537",
       "name": "flag of the United States of America",
-      "count": 18834,
+      "count": 18849,
       "file": "Flag of the United States (DDD-F-416E specifications).svg",
       "isFlagEntity": true,
       "colors": [
@@ -1120,7 +1120,7 @@
     {
       "qid": "Q43192",
       "name": "flag of France",
-      "count": 2461,
+      "count": 2462,
       "file": "Flag of France.svg",
       "isFlagEntity": true,
       "colors": [
@@ -1376,7 +1376,7 @@
     {
       "qid": "Q48160",
       "name": "flag of Germany",
-      "count": 333,
+      "count": 334,
       "file": "Flag of Germany.svg",
       "isFlagEntity": true,
       "colors": [
@@ -1890,7 +1890,7 @@
     {
       "qid": "Q81676",
       "name": "flag of Australia",
-      "count": 358,
+      "count": 359,
       "file": "Flag of Australia (converted).svg",
       "isFlagEntity": true,
       "colors": [
@@ -1933,7 +1933,7 @@
     {
       "qid": "Q81952",
       "name": "flag of Turkey",
-      "count": 318,
+      "count": 319,
       "file": "Flag of Turkey.svg",
       "isFlagEntity": true,
       "colors": [
@@ -3406,7 +3406,7 @@
     {
       "qid": "Q121688",
       "name": "flag of Spain",
-      "count": 420,
+      "count": 421,
       "file": "Flag of Spain.svg",
       "isFlagEntity": true,
       "colors": [
@@ -4665,7 +4665,7 @@
     {
       "qid": "Q134627",
       "name": "flag of the Philippines",
-      "count": 1714,
+      "count": 1716,
       "file": "Flag of the Philippines.svg",
       "isFlagEntity": true,
       "colors": [
@@ -4751,7 +4751,7 @@
     {
       "qid": "Q134885",
       "name": "flag of Thailand",
-      "count": 188,
+      "count": 189,
       "file": "Flag of Thailand.svg",
       "isFlagEntity": true,
       "colors": [
@@ -11233,7 +11233,7 @@
     {
       "qid": "Q495469",
       "name": "flag of Lower Saxony",
-      "count": 3,
+      "count": 4,
       "file": "Flag of Lower Saxony.svg",
       "isFlagEntity": true,
       "colors": [
@@ -13466,7 +13466,7 @@
     {
       "qid": "Q752837",
       "name": "flag of Illinois",
-      "count": 424,
+      "count": 426,
       "file": "Flag of Illinois.svg",
       "isFlagEntity": true,
       "colors": [
@@ -13888,7 +13888,7 @@
     {
       "qid": "Q828147",
       "name": "flag of Minnesota",
-      "count": 36,
+      "count": 37,
       "file": "Flag of Minnesota.svg",
       "isFlagEntity": true,
       "colors": [
@@ -14299,7 +14299,7 @@
     {
       "qid": "Q938601",
       "name": "flag of Galicia",
-      "count": 19,
+      "count": 20,
       "file": "Flag of Galicia.svg",
       "isFlagEntity": true,
       "colors": [
@@ -15729,7 +15729,7 @@
     {
       "qid": "Q1463762",
       "name": "National League of Families POW/MIA flag",
-      "count": 821,
+      "count": 823,
       "file": "United States POW-MIA flag.svg",
       "isFlagEntity": true,
       "colors": [
@@ -27147,7 +27147,7 @@
     {
       "qid": "Q74484535",
       "name": "flag of Bangsamoro",
-      "count": 97,
+      "count": 98,
       "file": "Flag of Bangsamoro.svg",
       "isFlagEntity": true,
       "colors": [
@@ -30469,7 +30469,7 @@
     {
       "qid": "Q98055852",
       "name": "flag of the European Union",
-      "count": 404,
+      "count": 406,
       "file": "Flag of Europe.svg",
       "isFlagEntity": true,
       "colors": [
