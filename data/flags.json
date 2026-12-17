@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T16:40:32.014Z",
+  "generated": "2026-12-17T12:20:11.807Z",
   "palette": [
     "red",
     "white",
@@ -1023,7 +1023,7 @@
     {
       "qid": "Q42537",
       "name": "flag of the United States of America",
-      "count": 18863,
+      "count": 18874,
       "file": "Flag of the United States (DDD-F-416E specifications).svg",
       "isFlagEntity": true,
       "colors": [
@@ -1144,7 +1144,7 @@
     {
       "qid": "Q43192",
       "name": "flag of France",
-      "count": 2463,
+      "count": 2464,
       "file": "Flag of France.svg",
       "isFlagEntity": true,
       "colors": [
@@ -1914,7 +1914,7 @@
     {
       "qid": "Q81676",
       "name": "flag of Australia",
-      "count": 361,
+      "count": 360,
       "file": "Flag of Australia (converted).svg",
       "isFlagEntity": true,
       "colors": [
@@ -3534,7 +3534,7 @@
     {
       "qid": "Q122482",
       "name": "flag of Europe",
-      "count": 1689,
+      "count": 1690,
       "file": "Flag of Europe.svg",
       "isFlagEntity": true,
       "colors": [
@@ -4041,7 +4041,7 @@
     {
       "qid": "Q130449",
       "name": "flag of Latvia",
-      "count": 62,
+      "count": 63,
       "file": "Flag of Latvia.svg",
       "isFlagEntity": true,
       "colors": [
@@ -4689,7 +4689,7 @@
     {
       "qid": "Q134627",
       "name": "flag of the Philippines",
-      "count": 1719,
+      "count": 1721,
       "file": "Flag of the Philippines.svg",
       "isFlagEntity": true,
       "colors": [
@@ -7245,7 +7245,7 @@
     {
       "qid": "Q169907",
       "name": "flag of São Tomé and Príncipe",
-      "count": 3,
+      "count": 4,
       "file": "Flag of São Tomé and Príncipe.svg",
       "isFlagEntity": true,
       "colors": [
@@ -15040,7 +15040,7 @@
     {
       "qid": "Q1285625",
       "name": "Australian Aboriginal flag",
-      "count": 91,
+      "count": 90,
       "file": "Australian Aboriginal Flag.svg",
       "isFlagEntity": true,
       "colors": [
@@ -15753,7 +15753,7 @@
     {
       "qid": "Q1463762",
       "name": "National League of Families POW/MIA flag",
-      "count": 824,
+      "count": 825,
       "file": "United States POW-MIA flag.svg",
       "isFlagEntity": true,
       "colors": [
@@ -27171,7 +27171,7 @@
     {
       "qid": "Q74484535",
       "name": "flag of Bangsamoro",
-      "count": 98,
+      "count": 100,
       "file": "Flag of Bangsamoro.svg",
       "isFlagEntity": true,
       "colors": [
