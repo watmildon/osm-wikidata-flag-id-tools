@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T12:20:11.807Z",
+  "generated": "2026-12-18T11:57:31.056Z",
   "palette": [
     "red",
     "white",
@@ -281,7 +281,7 @@
     {
       "qid": "Q18983",
       "name": "flag of Pennsylvania",
-      "count": 39,
+      "count": 40,
       "file": "Flag of Pennsylvania.svg",
       "isFlagEntity": true,
       "colors": [
@@ -1023,7 +1023,7 @@
     {
       "qid": "Q42537",
       "name": "flag of the United States of America",
-      "count": 18874,
+      "count": 18882,
       "file": "Flag of the United States (DDD-F-416E specifications).svg",
       "isFlagEntity": true,
       "colors": [
@@ -1065,7 +1065,7 @@
     {
       "qid": "Q42876",
       "name": "flag of Italy",
-      "count": 628,
+      "count": 629,
       "file": "Flag of Italy.svg",
       "isFlagEntity": true,
       "colors": [
@@ -1362,7 +1362,7 @@
     {
       "qid": "Q47891",
       "name": "flag of Finland",
-      "count": 309,
+      "count": 310,
       "file": "Flag of Finland.svg",
       "isFlagEntity": true,
       "colors": [
@@ -2210,7 +2210,7 @@
     {
       "qid": "Q83278",
       "name": "flag of the United Kingdom",
-      "count": 297,
+      "count": 298,
       "file": "Flag of the United Kingdom (1-2).svg",
       "isFlagEntity": true,
       "colors": [
@@ -3430,7 +3430,7 @@
     {
       "qid": "Q121688",
       "name": "flag of Spain",
-      "count": 421,
+      "count": 422,
       "file": "Flag of Spain.svg",
       "isFlagEntity": true,
       "colors": [
@@ -3534,7 +3534,7 @@
     {
       "qid": "Q122482",
       "name": "flag of Europe",
-      "count": 1690,
+      "count": 1691,
       "file": "Flag of Europe.svg",
       "isFlagEntity": true,
       "colors": [
@@ -4283,7 +4283,7 @@
     {
       "qid": "Q131147",
       "name": "flag of China",
-      "count": 1171,
+      "count": 1173,
       "file": "Flag of the People's Republic of China.svg",
       "isFlagEntity": true,
       "colors": [
@@ -4689,7 +4689,7 @@
     {
       "qid": "Q134627",
       "name": "flag of the Philippines",
-      "count": 1721,
+      "count": 1725,
       "file": "Flag of the Philippines.svg",
       "isFlagEntity": true,
       "colors": [
@@ -5005,7 +5005,7 @@
     {
       "qid": "Q148807",
       "name": "flag of Catalonia",
-      "count": 40,
+      "count": 41,
       "file": "Flag of Catalonia.svg",
       "isFlagEntity": true,
       "colors": [
@@ -10532,7 +10532,7 @@
     {
       "qid": "Q330517",
       "name": "flag of California",
-      "count": 380,
+      "count": 381,
       "file": "Flag of California.svg",
       "isFlagEntity": true,
       "colors": [
@@ -11376,7 +11376,7 @@
     {
       "qid": "Q512175",
       "name": "flag of Manitoba",
-      "count": 20,
+      "count": 21,
       "file": "Flag of the Province of Manitoba.svg",
       "isFlagEntity": true,
       "colors": [
@@ -12998,7 +12998,7 @@
     {
       "qid": "Q730106",
       "name": "flag of Florida",
-      "count": 100,
+      "count": 101,
       "file": "Flag of Florida.svg",
       "isFlagEntity": true,
       "colors": [
@@ -13414,7 +13414,7 @@
     {
       "qid": "Q752569",
       "name": "flag of Maryland",
-      "count": 68,
+      "count": 69,
       "file": "Flag of Maryland.svg",
       "isFlagEntity": true,
       "colors": [
@@ -14020,7 +14020,7 @@
     {
       "qid": "Q843879",
       "name": "flag of West Virginia",
-      "count": 11,
+      "count": 12,
       "file": "Flag of West Virginia.svg",
       "isFlagEntity": true,
       "colors": [
@@ -21627,7 +21627,7 @@
     {
       "qid": "Q5456801",
       "name": "flag of Pittsburgh",
-      "count": 0,
+      "count": 1,
       "file": "Flag of Pittsburgh, Pennsylvania.svg",
       "isFlagEntity": true,
       "colors": [
@@ -24623,6 +24623,32 @@
       }
     },
     {
+      "qid": "Q41534328",
+      "name": "flag of the province of Barcelona",
+      "count": 1,
+      "file": "Flag of Barcelona province(official).svg",
+      "wdImageProperty": "P18",
+      "reverseFile": null,
+      "isFlagEntity": true,
+      "colors": [
+        "yellow",
+        "red",
+        "white"
+      ],
+      "wdColors": [
+        "yellow",
+        "red",
+        "white"
+      ],
+      "icons": [],
+      "shape": "rectangle",
+      "flagType": null,
+      "flagName": "province of Barcelona",
+      "flagTypeSample": null,
+      "extraTags": {},
+      "aliases": []
+    },
+    {
       "qid": "Q42888728",
       "name": "flag of Setumaa",
       "count": 2,
@@ -27171,7 +27197,7 @@
     {
       "qid": "Q74484535",
       "name": "flag of Bangsamoro",
-      "count": 100,
+      "count": 104,
       "file": "Flag of Bangsamoro.svg",
       "isFlagEntity": true,
       "colors": [
