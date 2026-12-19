@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T11:57:31.056Z",
+  "generated": "2026-12-19T11:28:16.626Z",
   "palette": [
     "red",
     "white",
@@ -240,7 +240,7 @@
     {
       "qid": "Q16611",
       "name": "flag of Russia",
-      "count": 148,
+      "count": 149,
       "file": "Flag of Russia.svg",
       "isFlagEntity": true,
       "colors": [
@@ -1023,7 +1023,7 @@
     {
       "qid": "Q42537",
       "name": "flag of the United States of America",
-      "count": 18882,
+      "count": 18886,
       "file": "Flag of the United States (DDD-F-416E specifications).svg",
       "isFlagEntity": true,
       "colors": [
@@ -1755,7 +1755,7 @@
     {
       "qid": "Q81286",
       "name": "flag of Sweden",
-      "count": 658,
+      "count": 657,
       "file": "Flag of Sweden.svg",
       "isFlagEntity": true,
       "colors": [
@@ -1914,7 +1914,7 @@
     {
       "qid": "Q81676",
       "name": "flag of Australia",
-      "count": 360,
+      "count": 361,
       "file": "Flag of Australia (converted).svg",
       "isFlagEntity": true,
       "colors": [
@@ -3571,7 +3571,7 @@
     {
       "qid": "Q124020",
       "name": "flag of Switzerland",
-      "count": 147,
+      "count": 148,
       "file": "Flag of Switzerland.svg",
       "isFlagEntity": true,
       "colors": [
@@ -4283,7 +4283,7 @@
     {
       "qid": "Q131147",
       "name": "flag of China",
-      "count": 1173,
+      "count": 1175,
       "file": "Flag of the People's Republic of China.svg",
       "isFlagEntity": true,
       "colors": [
@@ -4689,7 +4689,7 @@
     {
       "qid": "Q134627",
       "name": "flag of the Philippines",
-      "count": 1725,
+      "count": 1729,
       "file": "Flag of the Philippines.svg",
       "isFlagEntity": true,
       "colors": [
@@ -12964,7 +12964,7 @@
     {
       "qid": "Q707471",
       "name": "flag of Bavaria",
-      "count": 24,
+      "count": 25,
       "file": "Flag of Bavaria (striped).svg",
       "isFlagEntity": true,
       "colors": [
@@ -27197,7 +27197,7 @@
     {
       "qid": "Q74484535",
       "name": "flag of Bangsamoro",
-      "count": 104,
+      "count": 107,
       "file": "Flag of Bangsamoro.svg",
       "isFlagEntity": true,
       "colors": [
