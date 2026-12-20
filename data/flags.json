@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T11:28:16.626Z",
+  "generated": "2026-12-20T11:36:42.064Z",
   "palette": [
     "red",
     "white",
@@ -49,7 +49,7 @@
     {
       "qid": "Q4575",
       "name": "flag of the Faroe Islands",
-      "count": 1,
+      "count": 2,
       "file": "Flag of the Faroe Islands.svg",
       "isFlagEntity": true,
       "colors": [
@@ -1023,7 +1023,7 @@
     {
       "qid": "Q42537",
       "name": "flag of the United States of America",
-      "count": 18886,
+      "count": 18890,
       "file": "Flag of the United States (DDD-F-416E specifications).svg",
       "isFlagEntity": true,
       "colors": [
@@ -1717,7 +1717,7 @@
     {
       "qid": "Q80110",
       "name": "flag of Canada",
-      "count": 1132,
+      "count": 1133,
       "file": "Flag of Canada (Pantone).svg",
       "isFlagEntity": true,
       "colors": [
@@ -2210,7 +2210,7 @@
     {
       "qid": "Q83278",
       "name": "flag of the United Kingdom",
-      "count": 298,
+      "count": 300,
       "file": "Flag of the United Kingdom (1-2).svg",
       "isFlagEntity": true,
       "colors": [
@@ -2334,7 +2334,7 @@
     {
       "qid": "Q101472",
       "name": "flag of Indonesia",
-      "count": 242,
+      "count": 240,
       "file": "Flag of Indonesia.svg",
       "isFlagEntity": true,
       "colors": [
@@ -4283,7 +4283,7 @@
     {
       "qid": "Q131147",
       "name": "flag of China",
-      "count": 1175,
+      "count": 1176,
       "file": "Flag of the People's Republic of China.svg",
       "isFlagEntity": true,
       "colors": [
@@ -4689,7 +4689,7 @@
     {
       "qid": "Q134627",
       "name": "flag of the Philippines",
-      "count": 1729,
+      "count": 1732,
       "file": "Flag of the Philippines.svg",
       "isFlagEntity": true,
       "colors": [
@@ -10793,7 +10793,7 @@
     {
       "qid": "Q392167",
       "name": "flag of Quebec",
-      "count": 82,
+      "count": 84,
       "file": "Flag of Quebec.svg",
       "isFlagEntity": true,
       "colors": [
@@ -27197,7 +27197,7 @@
     {
       "qid": "Q74484535",
       "name": "flag of Bangsamoro",
-      "count": 107,
+      "count": 108,
       "file": "Flag of Bangsamoro.svg",
       "isFlagEntity": true,
       "colors": [
