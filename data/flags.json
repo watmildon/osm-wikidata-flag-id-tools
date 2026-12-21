@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-20T11:36:42.064Z",
+  "generated": "2026-12-21T14:11:10.608Z",
   "palette": [
     "red",
     "white",
@@ -240,7 +240,7 @@
     {
       "qid": "Q16611",
       "name": "flag of Russia",
-      "count": 149,
+      "count": 148,
       "file": "Flag of Russia.svg",
       "isFlagEntity": true,
       "colors": [
@@ -940,7 +940,7 @@
     {
       "qid": "Q41673",
       "name": "flag of India",
-      "count": 131,
+      "count": 132,
       "file": "Flag of India.svg",
       "isFlagEntity": true,
       "colors": [
@@ -1023,7 +1023,7 @@
     {
       "qid": "Q42537",
       "name": "flag of the United States of America",
-      "count": 18890,
+      "count": 18897,
       "file": "Flag of the United States (DDD-F-416E specifications).svg",
       "isFlagEntity": true,
       "colors": [
@@ -1065,7 +1065,7 @@
     {
       "qid": "Q42876",
       "name": "flag of Italy",
-      "count": 629,
+      "count": 630,
       "file": "Flag of Italy.svg",
       "isFlagEntity": true,
       "colors": [
@@ -1362,7 +1362,7 @@
     {
       "qid": "Q47891",
       "name": "flag of Finland",
-      "count": 310,
+      "count": 311,
       "file": "Flag of Finland.svg",
       "isFlagEntity": true,
       "colors": [
@@ -1717,7 +1717,7 @@
     {
       "qid": "Q80110",
       "name": "flag of Canada",
-      "count": 1133,
+      "count": 1134,
       "file": "Flag of Canada (Pantone).svg",
       "isFlagEntity": true,
       "colors": [
@@ -1755,7 +1755,7 @@
     {
       "qid": "Q81286",
       "name": "flag of Sweden",
-      "count": 657,
+      "count": 658,
       "file": "Flag of Sweden.svg",
       "isFlagEntity": true,
       "colors": [
@@ -3726,7 +3726,7 @@
     {
       "qid": "Q127179",
       "name": "flag of Bangladesh",
-      "count": 12,
+      "count": 13,
       "file": "Flag of Bangladesh.svg",
       "isFlagEntity": true,
       "colors": [
@@ -4283,7 +4283,7 @@
     {
       "qid": "Q131147",
       "name": "flag of China",
-      "count": 1176,
+      "count": 1178,
       "file": "Flag of the People's Republic of China.svg",
       "isFlagEntity": true,
       "colors": [
@@ -4689,7 +4689,7 @@
     {
       "qid": "Q134627",
       "name": "flag of the Philippines",
-      "count": 1732,
+      "count": 1733,
       "file": "Flag of the Philippines.svg",
       "isFlagEntity": true,
       "colors": [
@@ -15753,7 +15753,7 @@
     {
       "qid": "Q1463762",
       "name": "National League of Families POW/MIA flag",
-      "count": 825,
+      "count": 826,
       "file": "United States POW-MIA flag.svg",
       "isFlagEntity": true,
       "colors": [
