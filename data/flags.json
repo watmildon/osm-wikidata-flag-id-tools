@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T14:11:10.608Z",
+  "generated": "2026-12-22T13:27:38.844Z",
   "palette": [
     "red",
     "white",
@@ -985,7 +985,7 @@
     {
       "qid": "Q42436",
       "name": "flag of Poland",
-      "count": 772,
+      "count": 774,
       "file": "Flag of Poland.svg",
       "isFlagEntity": true,
       "colors": [
@@ -1023,7 +1023,7 @@
     {
       "qid": "Q42537",
       "name": "flag of the United States of America",
-      "count": 18897,
+      "count": 18904,
       "file": "Flag of the United States (DDD-F-416E specifications).svg",
       "isFlagEntity": true,
       "colors": [
@@ -1065,7 +1065,7 @@
     {
       "qid": "Q42876",
       "name": "flag of Italy",
-      "count": 630,
+      "count": 631,
       "file": "Flag of Italy.svg",
       "isFlagEntity": true,
       "colors": [
@@ -1209,7 +1209,7 @@
     {
       "qid": "Q45136",
       "name": "flag of Syria",
-      "count": 11,
+      "count": 12,
       "file": "Flag of Syria (2025-).svg",
       "isFlagEntity": true,
       "colors": [
@@ -2488,7 +2488,7 @@
     {
       "qid": "Q102392",
       "name": "flag of Scotland",
-      "count": 25,
+      "count": 27,
       "file": "Flag of Scotland.svg",
       "isFlagEntity": true,
       "colors": [
@@ -3430,7 +3430,7 @@
     {
       "qid": "Q121688",
       "name": "flag of Spain",
-      "count": 422,
+      "count": 427,
       "file": "Flag of Spain.svg",
       "isFlagEntity": true,
       "colors": [
@@ -4157,7 +4157,7 @@
     {
       "qid": "Q130774",
       "name": "flag of Argentina",
-      "count": 639,
+      "count": 640,
       "file": "Flag of Argentina.svg",
       "isFlagEntity": true,
       "colors": [
@@ -4689,7 +4689,7 @@
     {
       "qid": "Q134627",
       "name": "flag of the Philippines",
-      "count": 1733,
+      "count": 1734,
       "file": "Flag of the Philippines.svg",
       "isFlagEntity": true,
       "colors": [
@@ -10532,7 +10532,7 @@
     {
       "qid": "Q330517",
       "name": "flag of California",
-      "count": 381,
+      "count": 382,
       "file": "Flag of California.svg",
       "isFlagEntity": true,
       "colors": [
@@ -11055,7 +11055,7 @@
     {
       "qid": "Q483774",
       "name": "flag of Uzbekistan",
-      "count": 19,
+      "count": 20,
       "file": "Flag of Uzbekistan.svg",
       "isFlagEntity": true,
       "colors": [
@@ -13414,7 +13414,7 @@
     {
       "qid": "Q752569",
       "name": "flag of Maryland",
-      "count": 69,
+      "count": 70,
       "file": "Flag of Maryland.svg",
       "isFlagEntity": true,
       "colors": [
@@ -14463,7 +14463,7 @@
     {
       "qid": "Q1064042",
       "name": "flag of New South Wales",
-      "count": 45,
+      "count": 46,
       "file": "Flag of New South Wales.svg",
       "isFlagEntity": true,
       "colors": [
@@ -15753,7 +15753,7 @@
     {
       "qid": "Q1463762",
       "name": "National League of Families POW/MIA flag",
-      "count": 826,
+      "count": 827,
       "file": "United States POW-MIA flag.svg",
       "isFlagEntity": true,
       "colors": [
@@ -38262,7 +38262,7 @@
     {
       "qid": "Q122872146",
       "name": "Mary flag",
-      "count": 3,
+      "count": 2,
       "file": "Maryjna flag of Poland.svg",
       "isFlagEntity": true,
       "colors": [
