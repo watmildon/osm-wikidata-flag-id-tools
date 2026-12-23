@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22T13:27:38.844Z",
+  "generated": "2026-12-23T13:04:05.144Z",
   "palette": [
     "red",
     "white",
@@ -327,7 +327,7 @@
     {
       "qid": "Q18993",
       "name": "flag of Virginia",
-      "count": 101,
+      "count": 102,
       "file": "Flag of Virginia.svg",
       "isFlagEntity": true,
       "colors": [
@@ -1023,7 +1023,7 @@
     {
       "qid": "Q42537",
       "name": "flag of the United States of America",
-      "count": 18904,
+      "count": 18915,
       "file": "Flag of the United States (DDD-F-416E specifications).svg",
       "isFlagEntity": true,
       "colors": [
@@ -1209,7 +1209,7 @@
     {
       "qid": "Q45136",
       "name": "flag of Syria",
-      "count": 12,
+      "count": 11,
       "file": "Flag of Syria (2025-).svg",
       "isFlagEntity": true,
       "colors": [
@@ -2169,7 +2169,7 @@
     {
       "qid": "Q83149",
       "name": "flag of Norway",
-      "count": 439,
+      "count": 440,
       "file": "Flag of Norway.svg",
       "isFlagEntity": true,
       "colors": [
@@ -2210,7 +2210,7 @@
     {
       "qid": "Q83278",
       "name": "flag of the United Kingdom",
-      "count": 300,
+      "count": 302,
       "file": "Flag of the United Kingdom (1-2).svg",
       "isFlagEntity": true,
       "colors": [
@@ -4689,7 +4689,7 @@
     {
       "qid": "Q134627",
       "name": "flag of the Philippines",
-      "count": 1734,
+      "count": 1735,
       "file": "Flag of the Philippines.svg",
       "isFlagEntity": true,
       "colors": [
@@ -4735,7 +4735,7 @@
     {
       "qid": "Q134874",
       "name": "flag of Bolivia",
-      "count": 43,
+      "count": 44,
       "file": "Flag of Bolivia.svg",
       "isFlagEntity": true,
       "colors": [
@@ -28725,7 +28725,7 @@
     {
       "qid": "Q96633914",
       "name": "“Progress” pride flag",
-      "count": 23,
+      "count": 24,
       "file": "LGBTQ+ rainbow flag Quasar \"Progress\" variant.svg",
       "isFlagEntity": true,
       "colors": [
@@ -39549,7 +39549,7 @@
     {
       "qid": "Q140002968",
       "name": "flag of Evanston",
-      "count": 5,
+      "count": 6,
       "file": "Flag of Evanston, Illinois (2024–present).svg",
       "isFlagEntity": true,
       "colors": [
