@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T13:04:05.144Z",
+  "generated": "2026-12-24T13:12:42.662Z",
   "palette": [
     "red",
     "white",
@@ -1023,7 +1023,7 @@
     {
       "qid": "Q42537",
       "name": "flag of the United States of America",
-      "count": 18915,
+      "count": 18934,
       "file": "Flag of the United States (DDD-F-416E specifications).svg",
       "isFlagEntity": true,
       "colors": [
@@ -1065,7 +1065,7 @@
     {
       "qid": "Q42876",
       "name": "flag of Italy",
-      "count": 631,
+      "count": 632,
       "file": "Flag of Italy.svg",
       "isFlagEntity": true,
       "colors": [
@@ -1362,7 +1362,7 @@
     {
       "qid": "Q47891",
       "name": "flag of Finland",
-      "count": 311,
+      "count": 313,
       "file": "Flag of Finland.svg",
       "isFlagEntity": true,
       "colors": [
@@ -1637,7 +1637,7 @@
     {
       "qid": "Q79198",
       "name": "flag of Vatican City",
-      "count": 72,
+      "count": 73,
       "file": "Flag of Vatican City (2023–present).svg",
       "isFlagEntity": true,
       "colors": [
@@ -1914,7 +1914,7 @@
     {
       "qid": "Q81676",
       "name": "flag of Australia",
-      "count": 361,
+      "count": 362,
       "file": "Flag of Australia (converted).svg",
       "isFlagEntity": true,
       "colors": [
@@ -4283,7 +4283,7 @@
     {
       "qid": "Q131147",
       "name": "flag of China",
-      "count": 1178,
+      "count": 1179,
       "file": "Flag of the People's Republic of China.svg",
       "isFlagEntity": true,
       "colors": [
@@ -4689,7 +4689,7 @@
     {
       "qid": "Q134627",
       "name": "flag of the Philippines",
-      "count": 1735,
+      "count": 1738,
       "file": "Flag of the Philippines.svg",
       "isFlagEntity": true,
       "colors": [
@@ -10981,7 +10981,7 @@
     {
       "qid": "Q462621",
       "name": "Torres Strait Islander flag",
-      "count": 39,
+      "count": 40,
       "file": "Torres Strait Flag Day 2021 - 51222675210.jpg",
       "isFlagEntity": true,
       "colors": [
@@ -15040,7 +15040,7 @@
     {
       "qid": "Q1285625",
       "name": "Australian Aboriginal flag",
-      "count": 90,
+      "count": 91,
       "file": "Australian Aboriginal Flag.svg",
       "isFlagEntity": true,
       "colors": [
@@ -27197,7 +27197,7 @@
     {
       "qid": "Q74484535",
       "name": "flag of Bangsamoro",
-      "count": 108,
+      "count": 110,
       "file": "Flag of Bangsamoro.svg",
       "isFlagEntity": true,
       "colors": [
@@ -30519,7 +30519,7 @@
     {
       "qid": "Q98055852",
       "name": "flag of the European Union",
-      "count": 406,
+      "count": 407,
       "file": "Flag of Europe.svg",
       "isFlagEntity": true,
       "colors": [
