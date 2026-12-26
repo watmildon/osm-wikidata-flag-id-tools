@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25T13:00:59.023Z",
+  "generated": "2026-12-26T12:23:44.819Z",
   "palette": [
     "red",
     "white",
@@ -592,7 +592,7 @@
     {
       "qid": "Q19427",
       "name": "flag of Oregon",
-      "count": 68,
+      "count": 70,
       "file": "Flag of Oregon.svg",
       "isFlagEntity": true,
       "colors": [
@@ -985,7 +985,7 @@
     {
       "qid": "Q42436",
       "name": "flag of Poland",
-      "count": 774,
+      "count": 776,
       "file": "Flag of Poland.svg",
       "isFlagEntity": true,
       "colors": [
@@ -1023,7 +1023,7 @@
     {
       "qid": "Q42537",
       "name": "flag of the United States of America",
-      "count": 18940,
+      "count": 18965,
       "file": "Flag of the United States (DDD-F-416E specifications).svg",
       "isFlagEntity": true,
       "colors": [
@@ -1914,7 +1914,7 @@
     {
       "qid": "Q81676",
       "name": "flag of Australia",
-      "count": 363,
+      "count": 364,
       "file": "Flag of Australia (converted).svg",
       "isFlagEntity": true,
       "colors": [
@@ -3534,7 +3534,7 @@
     {
       "qid": "Q122482",
       "name": "flag of Europe",
-      "count": 1691,
+      "count": 1692,
       "file": "Flag of Europe.svg",
       "isFlagEntity": true,
       "colors": [
@@ -3805,7 +3805,7 @@
     {
       "qid": "Q127974",
       "name": "flag of Ukraine",
-      "count": 320,
+      "count": 322,
       "file": "Flag of Ukraine.svg",
       "isFlagEntity": true,
       "colors": [
@@ -3920,7 +3920,7 @@
     {
       "qid": "Q128812",
       "name": "flag of Portugal",
-      "count": 99,
+      "count": 100,
       "file": "Flag of Portugal (official).svg",
       "isFlagEntity": true,
       "colors": [
@@ -4689,7 +4689,7 @@
     {
       "qid": "Q134627",
       "name": "flag of the Philippines",
-      "count": 1748,
+      "count": 1751,
       "file": "Flag of the Philippines.svg",
       "isFlagEntity": true,
       "colors": [
@@ -15040,7 +15040,7 @@
     {
       "qid": "Q1285625",
       "name": "Australian Aboriginal flag",
-      "count": 91,
+      "count": 92,
       "file": "Australian Aboriginal Flag.svg",
       "isFlagEntity": true,
       "colors": [
@@ -27197,7 +27197,7 @@
     {
       "qid": "Q74484535",
       "name": "flag of Bangsamoro",
-      "count": 118,
+      "count": 120,
       "file": "Flag of Bangsamoro.svg",
       "isFlagEntity": true,
       "colors": [
@@ -30492,7 +30492,7 @@
     {
       "qid": "Q98027472",
       "name": "New Zealand White Ensign",
-      "count": 3,
+      "count": 6,
       "file": "Naval Ensign of New Zealand.svg",
       "isFlagEntity": true,
       "colors": [
