@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-26T12:23:44.819Z",
+  "generated": "2026-12-27T12:38:27.251Z",
   "palette": [
     "red",
     "white",
@@ -985,7 +985,7 @@
     {
       "qid": "Q42436",
       "name": "flag of Poland",
-      "count": 776,
+      "count": 777,
       "file": "Flag of Poland.svg",
       "isFlagEntity": true,
       "colors": [
@@ -1023,7 +1023,7 @@
     {
       "qid": "Q42537",
       "name": "flag of the United States of America",
-      "count": 18965,
+      "count": 18966,
       "file": "Flag of the United States (DDD-F-416E specifications).svg",
       "isFlagEntity": true,
       "colors": [
@@ -1144,7 +1144,7 @@
     {
       "qid": "Q43192",
       "name": "flag of France",
-      "count": 2465,
+      "count": 2467,
       "file": "Flag of France.svg",
       "isFlagEntity": true,
       "colors": [
@@ -1914,7 +1914,7 @@
     {
       "qid": "Q81676",
       "name": "flag of Australia",
-      "count": 364,
+      "count": 366,
       "file": "Flag of Australia (converted).svg",
       "isFlagEntity": true,
       "colors": [
@@ -4283,7 +4283,7 @@
     {
       "qid": "Q131147",
       "name": "flag of China",
-      "count": 1179,
+      "count": 1180,
       "file": "Flag of the People's Republic of China.svg",
       "isFlagEntity": true,
       "colors": [
@@ -4689,7 +4689,7 @@
     {
       "qid": "Q134627",
       "name": "flag of the Philippines",
-      "count": 1751,
+      "count": 1753,
       "file": "Flag of the Philippines.svg",
       "isFlagEntity": true,
       "colors": [
@@ -4775,7 +4775,7 @@
     {
       "qid": "Q134885",
       "name": "flag of Thailand",
-      "count": 190,
+      "count": 192,
       "file": "Flag of Thailand.svg",
       "isFlagEntity": true,
       "colors": [
@@ -5698,7 +5698,7 @@
     {
       "qid": "Q160872",
       "name": "flag of Chile",
-      "count": 450,
+      "count": 451,
       "file": "Flag of Chile.svg",
       "isFlagEntity": true,
       "colors": [
@@ -5900,7 +5900,7 @@
     {
       "qid": "Q162781",
       "name": "flag of Iraq",
-      "count": 133,
+      "count": 134,
       "file": "Flag of Iraq.svg",
       "isFlagEntity": true,
       "colors": [
@@ -11296,7 +11296,7 @@
     {
       "qid": "Q497997",
       "name": "flag of Alabama",
-      "count": 35,
+      "count": 34,
       "file": "Flag of Alabama.svg",
       "isFlagEntity": true,
       "colors": [
@@ -14463,7 +14463,7 @@
     {
       "qid": "Q1064042",
       "name": "flag of New South Wales",
-      "count": 46,
+      "count": 48,
       "file": "Flag of New South Wales.svg",
       "isFlagEntity": true,
       "colors": [
@@ -15040,7 +15040,7 @@
     {
       "qid": "Q1285625",
       "name": "Australian Aboriginal flag",
-      "count": 92,
+      "count": 94,
       "file": "Australian Aboriginal Flag.svg",
       "isFlagEntity": true,
       "colors": [
@@ -27197,7 +27197,7 @@
     {
       "qid": "Q74484535",
       "name": "flag of Bangsamoro",
-      "count": 120,
+      "count": 121,
       "file": "Flag of Bangsamoro.svg",
       "isFlagEntity": true,
       "colors": [
