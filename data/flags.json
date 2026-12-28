@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-27T12:38:27.251Z",
+  "generated": "2026-12-28T15:31:26.616Z",
   "palette": [
     "red",
     "white",
@@ -731,7 +731,7 @@
     {
       "qid": "Q33213",
       "name": "flag of Armenia",
-      "count": 55,
+      "count": 56,
       "file": "Flag of Armenia.svg",
       "isFlagEntity": true,
       "colors": [
@@ -985,7 +985,7 @@
     {
       "qid": "Q42436",
       "name": "flag of Poland",
-      "count": 777,
+      "count": 778,
       "file": "Flag of Poland.svg",
       "isFlagEntity": true,
       "colors": [
@@ -1023,7 +1023,7 @@
     {
       "qid": "Q42537",
       "name": "flag of the United States of America",
-      "count": 18966,
+      "count": 18974,
       "file": "Flag of the United States (DDD-F-416E specifications).svg",
       "isFlagEntity": true,
       "colors": [
@@ -1106,7 +1106,7 @@
     {
       "qid": "Q43175",
       "name": "flag of Japan",
-      "count": 132,
+      "count": 133,
       "file": "Flag of Japan.svg",
       "isFlagEntity": true,
       "colors": [
@@ -1957,7 +1957,7 @@
     {
       "qid": "Q81952",
       "name": "flag of Turkey",
-      "count": 320,
+      "count": 321,
       "file": "Flag of Turkey.svg",
       "isFlagEntity": true,
       "colors": [
@@ -4157,7 +4157,7 @@
     {
       "qid": "Q130774",
       "name": "flag of Argentina",
-      "count": 640,
+      "count": 641,
       "file": "Flag of Argentina.svg",
       "isFlagEntity": true,
       "colors": [
@@ -4200,7 +4200,7 @@
     {
       "qid": "Q130807",
       "name": "flag of Slovenia",
-      "count": 142,
+      "count": 143,
       "file": "Flag of Slovenia.svg",
       "isFlagEntity": true,
       "colors": [
@@ -4283,7 +4283,7 @@
     {
       "qid": "Q131147",
       "name": "flag of China",
-      "count": 1180,
+      "count": 1181,
       "file": "Flag of the People's Republic of China.svg",
       "isFlagEntity": true,
       "colors": [
@@ -4569,7 +4569,7 @@
     {
       "qid": "Q134247",
       "name": "flag of the United Arab Emirates",
-      "count": 17,
+      "count": 18,
       "file": "Flag of the United Arab Emirates.svg",
       "isFlagEntity": true,
       "colors": [
@@ -5900,7 +5900,7 @@
     {
       "qid": "Q162781",
       "name": "flag of Iraq",
-      "count": 134,
+      "count": 135,
       "file": "Flag of Iraq.svg",
       "isFlagEntity": true,
       "colors": [
@@ -20280,7 +20280,7 @@
     {
       "qid": "Q4487410",
       "name": "flag and coat of arms of Pahang",
-      "count": 2,
+      "count": 3,
       "file": "Flag of Pahang.svg",
       "isFlagEntity": true,
       "colors": [
