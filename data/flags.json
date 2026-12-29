@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-28T15:31:26.616Z",
+  "generated": "2026-12-29T14:30:24.998Z",
   "palette": [
     "red",
     "white",
@@ -592,7 +592,7 @@
     {
       "qid": "Q19427",
       "name": "flag of Oregon",
-      "count": 70,
+      "count": 72,
       "file": "Flag of Oregon.svg",
       "isFlagEntity": true,
       "colors": [
@@ -985,7 +985,7 @@
     {
       "qid": "Q42436",
       "name": "flag of Poland",
-      "count": 778,
+      "count": 782,
       "file": "Flag of Poland.svg",
       "isFlagEntity": true,
       "colors": [
@@ -1023,7 +1023,7 @@
     {
       "qid": "Q42537",
       "name": "flag of the United States of America",
-      "count": 18974,
+      "count": 18983,
       "file": "Flag of the United States (DDD-F-416E specifications).svg",
       "isFlagEntity": true,
       "colors": [
@@ -1914,7 +1914,7 @@
     {
       "qid": "Q81676",
       "name": "flag of Australia",
-      "count": 366,
+      "count": 367,
       "file": "Flag of Australia (converted).svg",
       "isFlagEntity": true,
       "colors": [
@@ -2169,7 +2169,7 @@
     {
       "qid": "Q83149",
       "name": "flag of Norway",
-      "count": 440,
+      "count": 442,
       "file": "Flag of Norway.svg",
       "isFlagEntity": true,
       "colors": [
@@ -2210,7 +2210,7 @@
     {
       "qid": "Q83278",
       "name": "flag of the United Kingdom",
-      "count": 302,
+      "count": 303,
       "file": "Flag of the United Kingdom (1-2).svg",
       "isFlagEntity": true,
       "colors": [
@@ -2334,7 +2334,7 @@
     {
       "qid": "Q101472",
       "name": "flag of Indonesia",
-      "count": 240,
+      "count": 241,
       "file": "Flag of Indonesia.svg",
       "isFlagEntity": true,
       "colors": [
@@ -2953,7 +2953,7 @@
     {
       "qid": "Q103046",
       "name": "flag of Niger",
-      "count": 7,
+      "count": 8,
       "file": "Flag of Niger.svg",
       "isFlagEntity": true,
       "colors": [
@@ -4157,7 +4157,7 @@
     {
       "qid": "Q130774",
       "name": "flag of Argentina",
-      "count": 641,
+      "count": 644,
       "file": "Flag of Argentina.svg",
       "isFlagEntity": true,
       "colors": [
@@ -4200,7 +4200,7 @@
     {
       "qid": "Q130807",
       "name": "flag of Slovenia",
-      "count": 143,
+      "count": 144,
       "file": "Flag of Slovenia.svg",
       "isFlagEntity": true,
       "colors": [
@@ -5498,7 +5498,7 @@
     {
       "qid": "Q160255",
       "name": "flag of Peru",
-      "count": 38,
+      "count": 39,
       "file": "Flag of Peru.svg",
       "isFlagEntity": true,
       "colors": [
@@ -5698,7 +5698,7 @@
     {
       "qid": "Q160872",
       "name": "flag of Chile",
-      "count": 451,
+      "count": 452,
       "file": "Flag of Chile.svg",
       "isFlagEntity": true,
       "colors": [
@@ -10339,7 +10339,7 @@
     {
       "qid": "Q285418",
       "name": "flag of Michigan",
-      "count": 55,
+      "count": 56,
       "file": "Flag of Michigan.svg",
       "isFlagEntity": true,
       "colors": [
@@ -15753,7 +15753,7 @@
     {
       "qid": "Q1463762",
       "name": "National League of Families POW/MIA flag",
-      "count": 827,
+      "count": 828,
       "file": "United States POW-MIA flag.svg",
       "isFlagEntity": true,
       "colors": [
@@ -18998,7 +18998,7 @@
     {
       "qid": "Q2875801",
       "name": "flag of Córdoba Province, Argentina",
-      "count": 6,
+      "count": 7,
       "file": "Bandera de la Provincia de Córdoba 2014.svg",
       "isFlagEntity": true,
       "colors": [
@@ -25689,7 +25689,7 @@
     {
       "qid": "Q64300176",
       "name": "McDonald's flag",
-      "count": 225,
+      "count": 224,
       "file": "Flag of the McDonald's Corporation (pre-2006).svg",
       "isFlagEntity": true,
       "colors": [
@@ -30919,7 +30919,7 @@
     {
       "qid": "Q100711795",
       "name": "Tree City USA flag",
-      "count": 11,
+      "count": 12,
       "file": "Tree City USA - DPLA - 311c0c8ed551f658c2102efe58f12c1e.jpg",
       "isFlagEntity": true,
       "colors": [
