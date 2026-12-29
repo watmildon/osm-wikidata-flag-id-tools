@@ -133,3 +133,15 @@ drop your exported file in at `data/overrides.json` and GitHub will show a
 clean per-flag diff that's easy to review.
 
 Or just send a file to me.
+
+## License
+
+The code is [MIT](LICENSE), and so are the descriptions, colors and other details curated for this site. These parts keep their own terms:
+
+- The flag images in `flags/` are mostly from [Wikimedia Commons](https://commons.wikimedia.org/), each under the license on its Commons page. The four in `flags/local/` are not from Commons and belong to their owners.
+- The usage counts and tags come from OpenStreetMap, © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), ODbL.
+- Some flag names and tags come from the [Name Suggestion Index](https://github.com/osmlab/name-suggestion-index), BSD 3-Clause ([license text](licenses/name-suggestion-index-BSD-3-Clause.md)).
+- A few flag descriptions are from the English Wikipedia articles about those flags, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+- The magnifying glass in `logo.svg` is from the OpenStreetMap US logo.
+
+Wikidata's data is CC0.
