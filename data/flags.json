@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30T13:38:50.662Z",
+  "generated": "2026-12-31T03:34:18.874Z",
   "palette": [
     "red",
     "white",
@@ -15854,7 +15854,10 @@
       "wdImageProperty": "P18",
       "reverseFile": null,
       "isFlagEntity": true,
-      "colors": [],
+      "colors": [
+        "red",
+        "white"
+      ],
       "wdColors": [],
       "icons": [],
       "shape": "rectangle",
@@ -16788,7 +16791,13 @@
       "wdImageProperty": "P18",
       "reverseFile": null,
       "isFlagEntity": true,
-      "colors": [],
+      "colors": [
+        "white",
+        "yellow",
+        "black",
+        "blue",
+        "red"
+      ],
       "wdColors": [],
       "icons": [],
       "shape": "rectangle",
@@ -18561,7 +18570,12 @@
       "wdImageProperty": "P18",
       "reverseFile": null,
       "isFlagEntity": true,
-      "colors": [],
+      "colors": [
+        "brown",
+        "gray",
+        "yellow",
+        "black"
+      ],
       "wdColors": [],
       "icons": [],
       "shape": "rectangle",
@@ -23304,7 +23318,10 @@
       "wdImageProperty": "P18",
       "reverseFile": null,
       "isFlagEntity": true,
-      "colors": [],
+      "colors": [
+        "red",
+        "black"
+      ],
       "wdColors": [],
       "icons": [],
       "shape": "rectangle",
@@ -24095,7 +24112,11 @@
       "wdImageProperty": "P18",
       "reverseFile": null,
       "isFlagEntity": true,
-      "colors": [],
+      "colors": [
+        "red",
+        "white",
+        "green"
+      ],
       "wdColors": [],
       "icons": [],
       "shape": "rectangle",
@@ -33272,7 +33293,11 @@
       "count": 1,
       "file": "Black American Heritage flag.svg",
       "isFlagEntity": true,
-      "colors": [],
+      "colors": [
+        "red",
+        "yellow",
+        "black"
+      ],
       "icons": [],
       "shape": "rectangle",
       "flagType": null,
@@ -37216,7 +37241,14 @@
       "wdImageProperty": "P18",
       "reverseFile": null,
       "isFlagEntity": true,
-      "colors": [],
+      "colors": [
+        "darkblue",
+        "purple",
+        "brown",
+        "yellow",
+        "white",
+        "lightblue"
+      ],
       "wdColors": [],
       "icons": [],
       "shape": "rectangle",
@@ -37382,7 +37414,11 @@
       "wdImageProperty": "P18",
       "reverseFile": null,
       "isFlagEntity": true,
-      "colors": [],
+      "colors": [
+        "red",
+        "white",
+        "green"
+      ],
       "wdColors": [],
       "icons": [],
       "shape": "rectangle",
@@ -37948,7 +37984,11 @@
       "wdImageProperty": "P18",
       "reverseFile": null,
       "isFlagEntity": true,
-      "colors": [],
+      "colors": [
+        "red",
+        "white",
+        "darkblue"
+      ],
       "wdColors": [],
       "icons": [],
       "shape": "rectangle",
@@ -39085,7 +39125,11 @@
       "wdImageProperty": "P18",
       "reverseFile": null,
       "isFlagEntity": true,
-      "colors": [],
+      "colors": [
+        "darkblue",
+        "white",
+        "brown"
+      ],
       "wdColors": [],
       "icons": [],
       "shape": "rectangle",
@@ -39607,7 +39651,11 @@
       "wdImageProperty": "P18",
       "reverseFile": null,
       "isFlagEntity": true,
-      "colors": [],
+      "colors": [
+        "red",
+        "white",
+        "black"
+      ],
       "wdColors": [],
       "icons": [],
       "shape": "rectangle",
@@ -39626,7 +39674,12 @@
       "wdImageProperty": "P18",
       "reverseFile": null,
       "isFlagEntity": true,
-      "colors": [],
+      "colors": [
+        "red",
+        "white",
+        "darkblue",
+        "yellow"
+      ],
       "wdColors": [],
       "icons": [],
       "shape": "rectangle",
@@ -39644,7 +39697,14 @@
       "wdImageProperty": "P18",
       "reverseFile": null,
       "isFlagEntity": true,
-      "colors": [],
+      "colors": [
+        "lightblue",
+        "yellow",
+        "blue",
+        "green",
+        "red",
+        "white"
+      ],
       "wdColors": [],
       "icons": [],
       "shape": "rectangle",
@@ -39662,7 +39722,12 @@
       "wdImageProperty": "P18",
       "reverseFile": null,
       "isFlagEntity": true,
-      "colors": [],
+      "colors": [
+        "yellow",
+        "darkblue",
+        "red",
+        "white"
+      ],
       "wdColors": [],
       "icons": [],
       "shape": "rectangle",
@@ -39704,7 +39769,12 @@
       "wdImageProperty": "P18",
       "reverseFile": null,
       "isFlagEntity": true,
-      "colors": [],
+      "colors": [
+        "green",
+        "white",
+        "yellow",
+        "brown"
+      ],
       "wdColors": [],
       "icons": [],
       "shape": "rectangle",
@@ -39947,7 +40017,10 @@
       "wdImageProperty": "P18",
       "reverseFile": null,
       "isFlagEntity": true,
-      "colors": [],
+      "colors": [
+        "red",
+        "black"
+      ],
       "wdColors": [],
       "icons": [],
       "shape": "rectangle",
@@ -39965,7 +40038,12 @@
       "wdImageProperty": "P18",
       "reverseFile": null,
       "isFlagEntity": true,
-      "colors": [],
+      "colors": [
+        "red",
+        "white",
+        "black",
+        "yellow"
+      ],
       "wdColors": [],
       "icons": [],
       "shape": "rectangle",
@@ -40007,7 +40085,11 @@
       "wdImageProperty": "P18",
       "reverseFile": null,
       "isFlagEntity": true,
-      "colors": [],
+      "colors": [
+        "white",
+        "darkblue",
+        "yellow"
+      ],
       "wdColors": [],
       "icons": [],
       "shape": "rectangle",

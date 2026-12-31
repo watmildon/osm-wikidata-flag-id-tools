@@ -4445,6 +4445,12 @@
       "colors": 1
     }
   },
+  "Q1585890": {
+    "colors": [
+      "red",
+      "white"
+    ]
+  },
   "Q1740429": {
     "description": "A yellow field with three horizontal red stripes through the middle.",
     "colors": [
@@ -4680,6 +4686,15 @@
       "colors": 3
     },
     "description": "Two equal horizontal bands of yellow over red."
+  },
+  "Q2145071": {
+    "colors": [
+      "white",
+      "yellow",
+      "black",
+      "blue",
+      "red"
+    ]
   },
   "Q2151681": {
     "description": "Divided by a wavy white horizontal band into a blue upper section (with a diagonal triangle from upper hoist) and a green lower triangle, with a red horizontal stripe near the bottom. A large yellow five-pointed star is centered.",
@@ -5119,6 +5134,14 @@
     "reviews": {
       "colors": 1
     }
+  },
+  "Q2635547": {
+    "colors": [
+      "brown",
+      "gray",
+      "yellow",
+      "black"
+    ]
   },
   "Q2635764": {
     "description": "A white field bearing a light blue saltire (diagonal cross from corner to corner); centered over the saltire, the Arkhangelsk coat of arms — a small shield ensigned by an imperial crown and wreathed by golden oak leaves, the shield itself depicting the Archangel Michael.",
@@ -6510,6 +6533,12 @@
       "colors": 1
     }
   },
+  "Q12147203": {
+    "colors": [
+      "red",
+      "black"
+    ]
+  },
   "Q12373049": {
     "description": "A blue field bearing a white cross extending to the edges (the horizontal arm slightly above center).",
     "reviews": {
@@ -6689,6 +6718,13 @@
       "colors": 1
     },
     "description": "A purple field bearing a white stylized emblem centered, formed of a circle with six radiating arrow-like points."
+  },
+  "Q21515087": {
+    "colors": [
+      "red",
+      "white",
+      "green"
+    ]
   },
   "Q21752527": {
     "colors": [
@@ -8461,7 +8497,12 @@
     }
   },
   "Q111940360": {
-    "description": "A black field with two red diagonal bands running from the upper corners toward the center; a gold laurel wreath surrounds a gold upright sword in the middle."
+    "description": "A black field with two red diagonal bands running from the upper corners toward the center; a gold laurel wreath surrounds a gold upright sword in the middle.",
+    "colors": [
+      "red",
+      "yellow",
+      "black"
+    ]
   },
   "Q112118624": {
     "description": "A white field bearing a red Latin cross (vertical and horizontal bands forming an offset cross). The upper hoist canton is blue and bears nine small white crosslets arranged in a diagonal cross pattern.",
@@ -9106,6 +9147,16 @@
       "star"
     ]
   },
+  "Q114643306": {
+    "colors": [
+      "darkblue",
+      "purple",
+      "brown",
+      "yellow",
+      "white",
+      "lightblue"
+    ]
+  },
   "Q114714073": {
     "colors": [
       "lightblue",
@@ -9139,6 +9190,13 @@
     "icons": [
       "cross",
       "diagonal"
+    ]
+  },
+  "Q115516837": {
+    "colors": [
+      "red",
+      "white",
+      "green"
     ]
   },
   "Q115527338": {
@@ -9235,6 +9293,13 @@
   },
   "Q118756714": {
     "description": "A blue field with the New Zealand ensign in the canton — Union Jack and four red stars of the Southern Cross — and a white badge in the fly showing the entwined NZP monogram within a wreath, topped by a crown."
+  },
+  "Q119500097": {
+    "colors": [
+      "red",
+      "white",
+      "darkblue"
+    ]
   },
   "Q119631640": {
     "colors": [
@@ -9502,6 +9567,13 @@
   "Q131584400": {
     "description": "A yellow field crossed by a broad black diagonal band from upper hoist to lower fly, with a crowned red shield centered bearing a green emblem."
   },
+  "Q132990120": {
+    "colors": [
+      "darkblue",
+      "white",
+      "brown"
+    ]
+  },
   "Q133050415": {
     "colors": [
       "yellow",
@@ -9670,7 +9742,38 @@
     "description": "A white field with a red rose centered in a wreath of green laurel branches, the word ROSEMONT arched above in black blackletter and the date 1956 below. The words VILLAGE OF ROSEMONT appear in black serif capitals across the lower half."
   },
   "Q140002976": {
-    "description": "A red field with a white castle of three crenellated towers centered, the device of the U.S. Army Corps of Engineers; the hoist and fly edges are trimmed with a fringe."
+    "description": "A red field with a white castle of three crenellated towers centered, the device of the U.S. Army Corps of Engineers; the hoist and fly edges are trimmed with a fringe.",
+    "colors": [
+      "red",
+      "white",
+      "black"
+    ]
+  },
+  "Q140002977": {
+    "colors": [
+      "red",
+      "white",
+      "darkblue",
+      "yellow"
+    ]
+  },
+  "Q140002980": {
+    "colors": [
+      "lightblue",
+      "yellow",
+      "blue",
+      "green",
+      "red",
+      "white"
+    ]
+  },
+  "Q140002984": {
+    "colors": [
+      "yellow",
+      "darkblue",
+      "red",
+      "white"
+    ]
   },
   "Q140002986": {
     "colors": [
@@ -9682,6 +9785,14 @@
       "colors": 2
     },
     "description": "Divided vertically: yellow at the hoist bearing a black crowned eagle with red beak and claws, red at the fly bearing a yellow key."
+  },
+  "Q140002996": {
+    "colors": [
+      "green",
+      "white",
+      "yellow",
+      "brown"
+    ]
   },
   "Q140005435": {
     "description": "Three equal vertical bands of green, white, and green, with the county seal centered on the white band depicting a Native American woman in profile."
@@ -9764,5 +9875,26 @@
     ],
     "shape": "rectangle",
     "description": "A blue field inside a yellow-edged red border, with a white cross throughout. Centered on the cross is a yellow laurel wreath encircling a small blue roundel bearing an owl."
+  },
+  "Q141780965": {
+    "colors": [
+      "red",
+      "black"
+    ]
+  },
+  "Q141892890": {
+    "colors": [
+      "red",
+      "white",
+      "black",
+      "yellow"
+    ]
+  },
+  "Q142603197": {
+    "colors": [
+      "white",
+      "darkblue",
+      "yellow"
+    ]
   }
 }
