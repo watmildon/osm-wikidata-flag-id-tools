@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31T03:34:18.874Z",
+  "generated": "2026-12-31T13:52:33.623Z",
   "palette": [
     "red",
     "white",
@@ -546,7 +546,7 @@
     {
       "qid": "Q19379",
       "name": "flag of North Carolina",
-      "count": 43,
+      "count": 44,
       "file": "Flag of North Carolina.svg",
       "isFlagEntity": true,
       "colors": [
@@ -985,7 +985,7 @@
     {
       "qid": "Q42436",
       "name": "flag of Poland",
-      "count": 786,
+      "count": 787,
       "file": "Flag of Poland.svg",
       "isFlagEntity": true,
       "colors": [
@@ -1023,7 +1023,7 @@
     {
       "qid": "Q42537",
       "name": "flag of the United States of America",
-      "count": 18986,
+      "count": 18991,
       "file": "Flag of the United States (DDD-F-416E specifications).svg",
       "isFlagEntity": true,
       "colors": [
@@ -1065,7 +1065,7 @@
     {
       "qid": "Q42876",
       "name": "flag of Italy",
-      "count": 633,
+      "count": 634,
       "file": "Flag of Italy.svg",
       "isFlagEntity": true,
       "colors": [
@@ -1106,7 +1106,7 @@
     {
       "qid": "Q43175",
       "name": "flag of Japan",
-      "count": 133,
+      "count": 135,
       "file": "Flag of Japan.svg",
       "isFlagEntity": true,
       "colors": [
@@ -3534,7 +3534,7 @@
     {
       "qid": "Q122482",
       "name": "flag of Europe",
-      "count": 1692,
+      "count": 1694,
       "file": "Flag of Europe.svg",
       "isFlagEntity": true,
       "colors": [
@@ -3805,7 +3805,7 @@
     {
       "qid": "Q127974",
       "name": "flag of Ukraine",
-      "count": 322,
+      "count": 323,
       "file": "Flag of Ukraine.svg",
       "isFlagEntity": true,
       "colors": [
@@ -4283,7 +4283,7 @@
     {
       "qid": "Q131147",
       "name": "flag of China",
-      "count": 1182,
+      "count": 1183,
       "file": "Flag of the People's Republic of China.svg",
       "isFlagEntity": true,
       "colors": [
@@ -13297,7 +13297,7 @@
     {
       "qid": "Q752559",
       "name": "flag of Ohio",
-      "count": 342,
+      "count": 343,
       "file": "Flag of Ohio.svg",
       "isFlagEntity": true,
       "colors": [
@@ -20526,7 +20526,7 @@
     {
       "qid": "Q4488270",
       "name": "Flags of Kharkiv",
-      "count": 3,
+      "count": 4,
       "file": "Kharkiv-town-flag.svg",
       "isFlagEntity": true,
       "colors": [
