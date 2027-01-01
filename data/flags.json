@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31T13:52:33.623Z",
+  "generated": "2027-01-01T14:28:41.536Z",
   "palette": [
     "red",
     "white",
@@ -731,7 +731,7 @@
     {
       "qid": "Q33213",
       "name": "flag of Armenia",
-      "count": 56,
+      "count": 57,
       "file": "Flag of Armenia.svg",
       "isFlagEntity": true,
       "colors": [
@@ -1023,7 +1023,7 @@
     {
       "qid": "Q42537",
       "name": "flag of the United States of America",
-      "count": 18991,
+      "count": 18995,
       "file": "Flag of the United States (DDD-F-416E specifications).svg",
       "isFlagEntity": true,
       "colors": [
@@ -2210,7 +2210,7 @@
     {
       "qid": "Q83278",
       "name": "flag of the United Kingdom",
-      "count": 303,
+      "count": 304,
       "file": "Flag of the United Kingdom (1-2).svg",
       "isFlagEntity": true,
       "colors": [
@@ -4200,7 +4200,7 @@
     {
       "qid": "Q130807",
       "name": "flag of Slovenia",
-      "count": 144,
+      "count": 145,
       "file": "Flag of Slovenia.svg",
       "isFlagEntity": true,
       "colors": [
@@ -19164,7 +19164,7 @@
     {
       "qid": "Q2914899",
       "name": "Royal Air Force Ensign",
-      "count": 4,
+      "count": 5,
       "file": "Air Force Ensign of the United Kingdom.svg",
       "isFlagEntity": true,
       "colors": [
