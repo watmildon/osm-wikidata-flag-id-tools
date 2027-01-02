@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-01T14:28:41.536Z",
+  "generated": "2027-01-02T00:51:14.719Z",
   "palette": [
     "red",
     "white",
@@ -2611,7 +2611,10 @@
         "red",
         "yellow"
       ],
-      "icons": [],
+      "icons": [
+        "horizontal-stripes",
+        "star"
+      ],
       "shape": "rectangle",
       "flagType": "national",
       "flagName": "Guinea-Bissau",
@@ -2649,7 +2652,9 @@
         "green",
         "white"
       ],
-      "icons": [],
+      "icons": [
+        "vertical-stripes"
+      ],
       "shape": "rectangle",
       "flagType": "national",
       "flagName": "Nigeria",
@@ -2999,7 +3004,10 @@
         "red",
         "yellow"
       ],
-      "icons": [],
+      "icons": [
+        "crown",
+        "horizontal-stripes"
+      ],
       "shape": "rectangle",
       "flagType": "national",
       "flagName": "Liechtenstein",
@@ -3397,7 +3405,12 @@
         "white",
         "yellow"
       ],
-      "icons": [],
+      "icons": [
+        "coa",
+        "people",
+        "animal",
+        "text"
+      ],
       "shape": "rectangle",
       "flagType": "regional",
       "flagName": "New Jersey",
@@ -8341,7 +8354,11 @@
         "white",
         "yellow"
       ],
-      "icons": [],
+      "icons": [
+        "coa",
+        "diagonal",
+        "cross"
+      ],
       "shape": "rectangle",
       "flagType": "national",
       "flagName": "Fiji",
@@ -8763,7 +8780,10 @@
         "red",
         "white"
       ],
-      "icons": [],
+      "icons": [
+        "horizontal-stripes",
+        "animal"
+      ],
       "shape": "rectangle",
       "flagType": "national",
       "flagName": "Wales",
@@ -11659,7 +11679,9 @@
         "red",
         "white"
       ],
-      "icons": [],
+      "icons": [
+        "horizontal-stripes"
+      ],
       "shape": "rectangle",
       "flagType": "regional",
       "flagName": "Bremen",
@@ -12489,7 +12511,9 @@
         "red",
         "white"
       ],
-      "icons": [],
+      "icons": [
+        "building"
+      ],
       "shape": "rectangle",
       "flagType": null,
       "flagName": "Hamburg",
@@ -13385,7 +13409,13 @@
         "white",
         "yellow"
       ],
-      "icons": [],
+      "icons": [
+        "coa",
+        "people",
+        "text",
+        "animal",
+        "ship"
+      ],
       "shape": "rectangle",
       "flagType": "regional",
       "flagName": "Delaware",
@@ -14033,7 +14063,12 @@
         "white",
         "yellow"
       ],
-      "icons": [],
+      "icons": [
+        "coa",
+        "text",
+        "people",
+        "plant"
+      ],
       "shape": "rectangle",
       "flagType": "regional",
       "flagName": "West Virginia",
@@ -14192,7 +14227,12 @@
         "white",
         "yellow"
       ],
-      "icons": [],
+      "icons": [
+        "animal",
+        "horizontal-stripes",
+        "vertical-stripes",
+        "diagonal"
+      ],
       "shape": "rectangle",
       "flagType": "regional",
       "flagName": "South Australia",
@@ -15181,7 +15221,10 @@
         "white",
         "yellow"
       ],
-      "icons": [],
+      "icons": [
+        "animal",
+        "triangle"
+      ],
       "shape": "square",
       "flagType": null,
       "flagName": "canton of Thurgau",
@@ -19979,7 +20022,10 @@
         "white",
         "yellow"
       ],
-      "icons": [],
+      "icons": [
+        "weapon",
+        "triangle"
+      ],
       "shape": "rectangle",
       "flagType": null,
       "flagName": "Q3744856",
@@ -20950,7 +20996,11 @@
         "white",
         "yellow"
       ],
-      "icons": [],
+      "icons": [
+        "triangle",
+        "horizontal-stripes",
+        "building"
+      ],
       "shape": "rectangle",
       "flagType": null,
       "flagName": "Acadiana",
@@ -21673,7 +21723,10 @@
         "yellow",
         "lightblue"
       ],
-      "icons": [],
+      "icons": [
+        "horizontal-stripes",
+        "vertical-stripes"
+      ],
       "shape": "rectangle",
       "flagType": null,
       "flagName": "Portland",
@@ -21817,7 +21870,9 @@
         "white",
         "yellow"
       ],
-      "icons": [],
+      "icons": [
+        "map"
+      ],
       "shape": "rectangle",
       "flagType": null,
       "flagName": "Chatham Islands",
@@ -22526,7 +22581,9 @@
         "black",
         "brown"
       ],
-      "icons": [],
+      "icons": [
+        "plant"
+      ],
       "shape": "rectangle",
       "flagType": null,
       "flagName": "Pine Tree Flag",
@@ -23116,7 +23173,9 @@
         "red",
         "white"
       ],
-      "icons": [],
+      "icons": [
+        "horizontal-stripes"
+      ],
       "shape": "rectangle",
       "flagType": "regional",
       "flagName": "Identiti Sabah",
@@ -23502,7 +23561,9 @@
         "white",
         "yellow"
       ],
-      "icons": [],
+      "icons": [
+        "horizontal-stripes"
+      ],
       "shape": "rectangle",
       "flagType": null,
       "flagName": "Terschelling",
@@ -24708,7 +24769,9 @@
         "pink",
         "white"
       ],
-      "icons": [],
+      "icons": [
+        "horizontal-stripes"
+      ],
       "shape": "rectangle",
       "flagType": "cultural",
       "flagName": "Transgender Pride",
@@ -26098,7 +26161,10 @@
         "red"
       ],
       "wdColors": [],
-      "icons": [],
+      "icons": [
+        "horizontal-stripes",
+        "star"
+      ],
       "shape": "rectangle",
       "flagType": null,
       "flagName": "31-star flag of the United States",
@@ -28325,7 +28391,9 @@
         "black",
         "purple"
       ],
-      "icons": [],
+      "icons": [
+        "horizontal-stripes"
+      ],
       "shape": "rectangle",
       "flagType": null,
       "flagName": "genderfluid pride flag",
@@ -32204,7 +32272,9 @@
         "red",
         "yellow"
       ],
-      "icons": [],
+      "icons": [
+        "vertical-stripes"
+      ],
       "shape": "rectangle",
       "flagType": null,
       "flagName": "Aix-en-Provence",
@@ -32690,7 +32760,9 @@
         "blue",
         "white"
       ],
-      "icons": [],
+      "icons": [
+        "triangle"
+      ],
       "shape": "rectangle",
       "flagType": null,
       "flagName": "Halle",
@@ -33050,7 +33122,10 @@
         "white",
         "yellow"
       ],
-      "icons": [],
+      "icons": [
+        "crown",
+        "diagonal"
+      ],
       "shape": "rectangle",
       "flagType": "regional",
       "flagName": "Alsace",
@@ -35058,7 +35133,10 @@
         "yellow",
         "darkblue"
       ],
-      "icons": [],
+      "icons": [
+        "vertical-stripes",
+        "crescent"
+      ],
       "shape": "rectangle",
       "flagType": null,
       "flagName": "Waltenheim",
@@ -35490,7 +35568,9 @@
         "red",
         "yellow"
       ],
-      "icons": [],
+      "icons": [
+        "vertical-stripes"
+      ],
       "shape": "rectangle",
       "flagType": null,
       "flagName": "Ax-les-Thermes",
@@ -35629,7 +35709,9 @@
         "yellow",
         "blue"
       ],
-      "icons": [],
+      "icons": [
+        "horizontal-stripes"
+      ],
       "shape": "rectangle",
       "flagType": null,
       "flagName": "Sospel",
@@ -36166,7 +36248,9 @@
         "white",
         "yellow"
       ],
-      "icons": [],
+      "icons": [
+        "animal"
+      ],
       "shape": "rectangle",
       "flagType": "regional",
       "flagName": "Dauphiné",
@@ -36959,7 +37043,10 @@
         "white",
         "yellow"
       ],
-      "icons": [],
+      "icons": [
+        "crown",
+        "diagonal"
+      ],
       "shape": "rectangle",
       "flagType": null,
       "flagName": "Alsace",
@@ -38189,7 +38276,10 @@
         "white",
         "yellow"
       ],
-      "icons": [],
+      "icons": [
+        "building",
+        "star"
+      ],
       "shape": "rectangle",
       "flagType": null,
       "flagName": "Beehive Flag",
@@ -39460,7 +39550,10 @@
         "white",
         "yellow"
       ],
-      "icons": [],
+      "icons": [
+        "coa",
+        "horizontal-stripes"
+      ],
       "shape": "rectangle",
       "flagType": null,
       "flagName": "Q137884710",

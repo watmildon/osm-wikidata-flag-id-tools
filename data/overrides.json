@@ -863,13 +863,20 @@
     "description": "Divided vertically into a red band at the hoist (one-third) and a two-band fly (yellow on top, green on the bottom). A black five-pointed star sits centered on the red hoist band.",
     "reviews": {
       "colors": 1
-    }
+    },
+    "icons": [
+      "horizontal-stripes",
+      "star"
+    ]
   },
   "Q102960": {
     "description": "Three equal vertical bands of green (hoist), white, and green.",
     "reviews": {
       "colors": 1
-    }
+    },
+    "icons": [
+      "vertical-stripes"
+    ]
   },
   "Q102967": {
     "description": "Three equal vertical bands of orange (hoist), white, and green.",
@@ -945,7 +952,11 @@
     ],
     "reviews": {
       "colors": 1
-    }
+    },
+    "icons": [
+      "crown",
+      "horizontal-stripes"
+    ]
   },
   "Q103064": {
     "description": "A wide red horizontal stripe in the center bordered above and below by a thin white stripe and then a broad blue stripe. A red five-pointed star inside a white disc is set on the red stripe near the hoist.",
@@ -1037,7 +1048,13 @@
     "description": "A buff field with the New Jersey coat of arms centered: a shield with three plows, flanked by two female figures, surmounted by a horse's head atop a knight's helmet, with a banner below reading \"LIBERTY AND PROSPERITY 1776\".",
     "reviews": {
       "description": 1
-    }
+    },
+    "icons": [
+      "coa",
+      "people",
+      "animal",
+      "text"
+    ]
   },
   "Q121688": {
     "colors": [
@@ -2470,7 +2487,12 @@
     }
   },
   "Q182514": {
-    "description": "A light blue field with the Union Jack in the upper hoist canton and the Fijian shield centered in the fly: a white shield with a red Saint George's cross above and quartered scenes (lion, palm tree, dove, sugar cane, coconut) below."
+    "description": "A light blue field with the Union Jack in the upper hoist canton and the Fijian shield centered in the fly: a white shield with a red Saint George's cross above and quartered scenes (lion, palm tree, dove, sugar cane, coconut) below.",
+    "icons": [
+      "coa",
+      "diagonal",
+      "cross"
+    ]
   },
   "Q182773": {
     "description": "A black field bearing a white skull above two white crossed bones (the classic pirate Jolly Roger).",
@@ -2575,7 +2597,11 @@
     "description": "A horizontal bicolor of white (top) and green, with a large red passant dragon centered.",
     "reviews": {
       "colors": 1
-    }
+    },
+    "icons": [
+      "horizontal-stripes",
+      "animal"
+    ]
   },
   "Q186226": {
     "description": "A red field bearing the triskelion: three armoured legs joined at the hip, with golden spurs, arranged radially.",
@@ -3346,7 +3372,10 @@
     "description": "Eight alternating horizontal bands of red and white. The hoist has a vertical column of seven small alternating red and white squares (a checker pattern).",
     "reviews": {
       "colors": 1
-    }
+    },
+    "icons": [
+      "horizontal-stripes"
+    ]
   },
   "Q567838": {
     "description": "A medium blue field with a large gold sun centered, containing the state seal in blue and white. \"SOUTH DAKOTA\" arches above and \"THE MOUNT RUSHMORE STATE\" arches below in gold.",
@@ -3548,7 +3577,10 @@
     "description": "A red field bearing a white three-towered castle (the central tower with a cross, flanked by two with six-pointed stars above) outlined in black, centered.",
     "reviews": {
       "colors": 1
-    }
+    },
+    "icons": [
+      "building"
+    ]
   },
   "Q663111": {
     "description": "Five horizontal bands of blue (top), white, yellow (narrow), white, and red.",
@@ -3808,7 +3840,14 @@
     "description": "A colonial blue field with a buff-colored diamond centered bearing the Delaware coat of arms (a farmer and a militiaman flanking a shield with cattle, wheat, and a ship, with a banner reading \"LIBERTY AND INDEPENDENCE\"). Below the diamond the date \"DECEMBER 7, 1787\" appears in white.",
     "reviews": {
       "colors": 1
-    }
+    },
+    "icons": [
+      "coa",
+      "people",
+      "text",
+      "animal",
+      "ship"
+    ]
   },
   "Q752569": {
     "description": "A heraldic banner of arms divided into four quarters: two quarters bear the black and gold paly-bendy arms of the Calvert family; the other two bear the red and white quartered cross bottony of the Crossland family.",
@@ -3971,7 +4010,13 @@
     "description": "A white field with a navy blue border, bearing the state coat of arms centered: two men flanking a rock inscribed \"June 20, 1863\" with mining and farming tools, surrounded by a wreath of green rhododendron with red flowers, beneath a red banner reading \"STATE OF WEST VIRGINIA\" and above a red ribbon reading \"MONTANI SEMPER LIBERI\".",
     "reviews": {
       "colors": 1
-    }
+    },
+    "icons": [
+      "coa",
+      "text",
+      "people",
+      "plant"
+    ]
   },
   "Q851131": {
     "description": "A white field bearing the Budapest coat of arms centered — a quartered red shield ensigned with the Hungarian Holy Crown, supported by two golden lions. The top and bottom edges of the flag are bordered by a row of alternating red and green triangles (a stylized Hungarian Árpád motif).",
@@ -3998,7 +4043,13 @@
     }
   },
   "Q912854": {
-    "description": "A blue field with the Union Jack in the upper hoist canton, and a yellow disc in the fly bearing a black piping shrike (white-backed magpie) with wings outstretched."
+    "description": "A blue field with the Union Jack in the upper hoist canton, and a yellow disc in the fly bearing a black piping shrike (white-backed magpie) with wings outstretched.",
+    "icons": [
+      "animal",
+      "horizontal-stripes",
+      "vertical-stripes",
+      "diagonal"
+    ]
   },
   "Q913583": {
     "description": "A first-pattern Confederate States flag: three equal horizontal bands of red, white, and red, with a blue canton at the upper hoist bearing a ring of white five-pointed stars.",
@@ -4246,7 +4297,11 @@
   },
   "Q1392156": {
     "file": "Flag of Canton of Thurgau.svg",
-    "description": "Divided diagonally from upper hoist to lower fly: the upper triangle is white, the lower triangle is green. Two yellow lions rampant (one in each triangle) face the diagonal."
+    "description": "Divided diagonally from upper hoist to lower fly: the upper triangle is white, the lower triangle is green. Two yellow lions rampant (one in each triangle) face the diagonal.",
+    "icons": [
+      "animal",
+      "triangle"
+    ]
   },
   "Q1392158": {
     "file": "Flag of Canton of Schwyz.svg",
@@ -5552,7 +5607,11 @@
     "description": "A green field with a green vertical stripe at the hoist bearing a yellow upright spear flanked by two yellow swords; the fly extends as two white triangular tongues (pennant tips) edged in green.",
     "reviews": {
       "colors": 1
-    }
+    },
+    "icons": [
+      "weapon",
+      "triangle"
+    ]
   },
   "Q3973024": {
     "description": "An oval coat of arms on a blue field with a gold Gothic letter A and a red walking elephant beneath it; the oval is framed by an ornate silver scroll cartouche topped with a gold crown, with a red ribbon below carrying the letters S.P.Q.C."
@@ -5881,7 +5940,12 @@
     ],
     "reviews": {
       "colors": 1
-    }
+    },
+    "icons": [
+      "triangle",
+      "horizontal-stripes",
+      "building"
+    ]
   },
   "Q5456699": {
     "description": "A red field with the city coat of arms in the hoist (a shield divided into a blue field with a white fleur-de-lis and a white field with a castle, beneath a Union Jack chief), and \"Baton Rouge\" in large flowing white script across the fly.",
@@ -6096,7 +6160,11 @@
     ],
     "reviews": {
       "colors": 1
-    }
+    },
+    "icons": [
+      "horizontal-stripes",
+      "vertical-stripes"
+    ]
   },
   "Q5456811": {
     "flagType": "municipal",
@@ -6143,7 +6211,10 @@
     "description": "A blue field with a yellow rising sun (half-disc) centered on the lower edge; in front of and over the sun, a stylized white-and-green silhouette of a Chatham Island shape.",
     "reviews": {
       "colors": 1
-    }
+    },
+    "icons": [
+      "map"
+    ]
   },
   "Q5456858": {
     "description": "An orange field bordered top and bottom by a green-and-yellow striped band. Centered, a yellow circular seal reading \"SEAL OF THE CHEROKEE NATION\" enclosing a green wreath and a seven-pointed yellow star. Surrounding the seal, seven yellow seven-pointed stars; a single black seven-pointed star sits in the upper fly corner."
@@ -6350,7 +6421,10 @@
     }
   },
   "Q7195389": {
-    "description": "A white field bearing a green pine tree centered, with the words \"AN APPEAL TO HEAVEN\" in black above."
+    "description": "A white field bearing a green pine tree centered, with the words \"AN APPEAL TO HEAVEN\" in black above.",
+    "icons": [
+      "plant"
+    ]
   },
   "Q7373877": {
     "description": "A light blue field with the red and white Canadian flag (red maple leaf on white center, red vertical bands) in the upper hoist canton, and the RCAF roundel (dark blue and white concentric circles with a red maple leaf at the center) in the fly."
@@ -6485,7 +6559,10 @@
     "description": "Quartered into four sections: upper hoist light blue with a dark blue silhouette of Mount Kinabalu; upper fly mid-blue; lower hoist light blue; lower fly white. A horizontal red band runs along the bottom.",
     "reviews": {
       "colors": 1
-    }
+    },
+    "icons": [
+      "horizontal-stripes"
+    ]
   },
   "Q12060608": {
     "description": "A white field with a vertical red stripe along the hoist (broken with white) and a red triangular cutout from the fly. Centered is the Samogitian coat of arms: a red shield bearing a black bear, surmounted by a gold crown and flanked by two grey figures (a knight and a maiden), with a banner below reading \"PATRIA UNA\".",
@@ -6586,7 +6663,10 @@
     "description": "Five horizontal bands of red, blue, yellow, green, and white (top to bottom).",
     "reviews": {
       "colors": 1
-    }
+    },
+    "icons": [
+      "horizontal-stripes"
+    ]
   },
   "Q14515866": {
     "file": "Flag of Canton of Vaud.svg",
@@ -6852,7 +6932,10 @@
     "description": "Five equal horizontal bands of light blue, pink, white, pink, and light blue.",
     "reviews": {
       "colors": 1
-    }
+    },
+    "icons": [
+      "horizontal-stripes"
+    ]
   },
   "Q48790336": {
     "reviews": {
@@ -7251,7 +7334,11 @@
       "white",
       "red"
     ],
-    "description": "Thirteen alternating red and white horizontal stripes with a blue canton in the upper hoist. The canton holds 31 white five-pointed stars arranged in offset rows."
+    "description": "Thirteen alternating red and white horizontal stripes with a blue canton in the upper hoist. The canton holds 31 white five-pointed stars arranged in offset rows.",
+    "icons": [
+      "horizontal-stripes",
+      "star"
+    ]
   },
   "Q65037035": {
     "colors": [
@@ -7575,7 +7662,10 @@
     "reviews": {
       "colors": 1
     },
-    "description": "Five equal horizontal bands of pink, white, magenta, dark gray, and blue."
+    "description": "Five equal horizontal bands of pink, white, magenta, dark gray, and blue.",
+    "icons": [
+      "horizontal-stripes"
+    ]
   },
   "Q94600451": {
     "description": "A dark blue field bearing a centered photographic-style image of planet Earth (white and blue).",
@@ -8207,7 +8297,10 @@
     ],
     "reviews": {
       "colors": 1
-    }
+    },
+    "icons": [
+      "vertical-stripes"
+    ]
   },
   "Q106677160": {
     "flagType": "municipal",
@@ -8329,7 +8422,10 @@
     "description": "A white field with two blue triangular wedges meeting at center: one pointing in from the hoist and one pointing in from the fly, with white triangles above and below.",
     "reviews": {
       "colors": 1
-    }
+    },
+    "icons": [
+      "triangle"
+    ]
   },
   "Q106916570": {
     "description": "A vertical tricolor of black, white, and yellow.",
@@ -8420,7 +8516,11 @@
     "description": "A red field bisected by a wide white diagonal band edged in white scallops, running from the upper hoist to the lower fly. The two red triangles each bear three yellow crowns trimmed with white clover-leaf trefoils.",
     "reviews": {
       "colors": 1
-    }
+    },
+    "icons": [
+      "crown",
+      "diagonal"
+    ]
   },
   "Q110728191": {
     "description": "A black field with a rampant white lion crowned in gold, with a red tongue and yellow claws, wearing a gold collar with a small cross.",
@@ -8833,7 +8933,11 @@
     "reviews": {
       "colors": 1
     },
-    "description": "A vertical bicolor of blue at the hoist and yellow at the fly, with a shield centered across the join: the shield is halved blue and yellow with two crescents in counterchanged colors."
+    "description": "A vertical bicolor of blue at the hoist and yellow at the fly, with a shield centered across the join: the shield is halved blue and yellow with two crescents in counterchanged colors.",
+    "icons": [
+      "vertical-stripes",
+      "crescent"
+    ]
   },
   "Q113329858": {
     "description": "A light blue field bearing three yellow trefoil (three-lobed leaf) shapes arranged in a triangle (two above, one below).",
@@ -8907,7 +9011,10 @@
     "reviews": {
       "colors": 1
     },
-    "description": "A field of vertical yellow and red stripes — four red stripes alternating with five yellow stripes."
+    "description": "A field of vertical yellow and red stripes — four red stripes alternating with five yellow stripes.",
+    "icons": [
+      "vertical-stripes"
+    ]
   },
   "Q113355334": {
     "reviews": {
@@ -8922,7 +9029,10 @@
     "description": "Two equal horizontal bands of blue (top) and yellow.",
     "reviews": {
       "colors": 1
-    }
+    },
+    "icons": [
+      "horizontal-stripes"
+    ]
   },
   "Q113361764": {
     "description": "A red field with a large white sixteen-pointed star (the Star of the Magi) centered.",
@@ -8975,7 +9085,10 @@
     }
   },
   "Q113469216": {
-    "description": "Quartered: upper hoist blue with three gold fleurs-de-lis; upper fly yellow with a blue dolphin with red fins; lower hoist yellow with a blue dolphin with red fins; lower fly blue with three gold fleurs-de-lis."
+    "description": "Quartered: upper hoist blue with three gold fleurs-de-lis; upper fly yellow with a blue dolphin with red fins; lower hoist yellow with a blue dolphin with red fins; lower fly blue with three gold fleurs-de-lis.",
+    "icons": [
+      "animal"
+    ]
   },
   "Q113470396": {
     "colors": [
@@ -9109,7 +9222,11 @@
     "reviews": {
       "colors": 1
     },
-    "description": "A red field with two contrasting halves: the hoist side bears a white band edged with stylized clouds along its diagonal edge, and the fly side has a yellow diagonal stripe with rows of yellow stylized crowns on the red background."
+    "description": "A red field with two contrasting halves: the hoist side bears a white band edged with stylized clouds along its diagonal edge, and the fly side has a yellow diagonal stripe with rows of yellow stylized crowns on the red background.",
+    "icons": [
+      "crown",
+      "diagonal"
+    ]
   },
   "Q113558961": {
     "reviews": {
@@ -9368,7 +9485,11 @@
     ],
     "reviews": {
       "colors": 1
-    }
+    },
+    "icons": [
+      "building",
+      "star"
+    ]
   },
   "Q121800081": {
     "colors": [
@@ -9673,7 +9794,11 @@
     "description": "Three equal vertical bands of red, green, and blue."
   },
   "Q137884710": {
-    "description": "A magenta field with a horizontal white stripe across the middle, charged in the center with a shield bearing a black eagle and topped by a gold crown."
+    "description": "A magenta field with a horizontal white stripe across the middle, charged in the center with a shield bearing a black eagle and topped by a gold crown.",
+    "icons": [
+      "coa",
+      "horizontal-stripes"
+    ]
   },
   "Q138307557": {
     "description": "A yellow field bearing a black-bordered seal centered, with \"City of Naga, Cebu, Philippines\" around the rim and three small scenes inside the seal."
