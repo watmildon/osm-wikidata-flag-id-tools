@@ -12,10 +12,14 @@ const COLOR_SWATCHES = {
   black: "#111827",
   orange: "#ea580c",
   brown: "#92400e",
+  tan: "#d9bc8c",
   purple: "#7e22ce",
   pink: "#ec4899",
   gray: "#9ca3af",
 };
+
+// Shown in place of the slug. Gold shades are tagged yellow.
+const COLOR_LABELS = { yellow: "yellow / gold" };
 
 const ICON_LABELS = {
   text: "Text",
@@ -75,7 +79,7 @@ export function renderFilters(meta) {
   for (const c of meta.palette) {
     colorRoot.appendChild(
       chip({
-        label: c,
+        label: COLOR_LABELS[c] ?? c,
         swatchColor: COLOR_SWATCHES[c],
         pressed: state.colors.has(c),
         onClick: () => toggleColor(c),

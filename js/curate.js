@@ -20,9 +20,10 @@ const RANDOMIZE_STORAGE_KEY = "osm-flag-curate-randomize";
 const COLOR_SWATCHES = {
   red: "#dc2626", white: "#ffffff", blue: "#1d4ed8", darkblue: "#1e2a5e",
   lightblue: "#7dd3fc", green: "#16a34a", yellow: "#facc15",
-  black: "#111827", orange: "#ea580c", brown: "#92400e", purple: "#7e22ce",
+  black: "#111827", orange: "#ea580c", brown: "#92400e", tan: "#d9bc8c", purple: "#7e22ce",
   pink: "#ec4899", gray: "#9ca3af",
 };
+const COLOR_LABELS = { yellow: "yellow / gold" };
 const ICON_LABELS = {
   text: "Text", animal: "Animal", bird: "Bird", people: "People", plant: "Plant",
   star: "Star", sun: "Sun", cross: "Cross", crescent: "Crescent", circle: "Circle",
@@ -172,7 +173,7 @@ function renderChips() {
   colorRoot.innerHTML = "";
   for (const c of meta.palette) {
     colorRoot.appendChild(chip({
-      label: c, swatchColor: COLOR_SWATCHES[c],
+      label: COLOR_LABELS[c] ?? c, swatchColor: COLOR_SWATCHES[c],
       pressed: edit.colors.has(c),
       onClick: () => { edit.colors.has(c) ? edit.colors.delete(c) : edit.colors.add(c); renderChips(); },
     }));

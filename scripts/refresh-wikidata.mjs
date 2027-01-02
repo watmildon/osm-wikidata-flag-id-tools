@@ -73,7 +73,7 @@ const COLOR_QID_MAP = {
 // no-op nightly diffs that just shuffle identical colors.
 const PALETTE_ORDER = [
   "red", "white", "blue", "darkblue", "lightblue", "green", "yellow",
-  "black", "orange", "brown", "purple", "pink", "gray",
+  "black", "orange", "brown", "tan", "purple", "pink", "gray",
 ];
 const PALETTE_INDEX = new Map(PALETTE_ORDER.map((c, i) => [c, i]));
 function sortColors(colors) {

@@ -24,7 +24,7 @@ Filter by:
 
 - **Search** — name, description, or keyword (e.g. *crown*, *saltire*,
   *mountain*, *kufic*).
-- **Colors** — pick one or more from a 13-color palette. AND semantics
+- **Colors** — pick one or more from a 14-color palette. AND semantics
   across colors (a flag must contain *all* selected colors to match).
 - **Iconography** — star, cross, animal, plant, horizontal stripes, etc.
 - **Shape** — rectangle, square, pennant, other.

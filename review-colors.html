@@ -201,20 +201,21 @@
     const COLOR_SWATCHES = {
       red: "#dc2626", white: "#ffffff", blue: "#1d4ed8", darkblue: "#1e2a5e",
       lightblue: "#7dd3fc", green: "#16a34a", yellow: "#facc15",
-      black: "#111827", orange: "#ea580c", brown: "#92400e", purple: "#7e22ce",
+      black: "#111827", orange: "#ea580c", brown: "#92400e", tan: "#d9bc8c", purple: "#7e22ce",
       pink: "#ec4899", gray: "#9ca3af",
     };
+    const COLOR_LABELS = { yellow: "yellow / gold" };
     // Canonical palette order matches flags.json so toggling matches what
     // mappers see on the identifier page.
     const PALETTE = [
       "red", "white", "blue", "darkblue", "lightblue", "green", "yellow",
-      "black", "orange", "brown", "purple", "pink", "gray",
+      "black", "orange", "brown", "tan", "purple", "pink", "gray",
     ];
 
     mountReviewChips({
       field: "colors",
       values: PALETTE,
-      chipLabel: (v) => v,
+      chipLabel: (v) => COLOR_LABELS[v] ?? v,
       chipSwatch: (v) => COLOR_SWATCHES[v] ?? "#000",
       emptyLabel: "Missing colors",
     });

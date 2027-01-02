@@ -31,7 +31,7 @@ const EXIT_PARTIAL = 3;   // build completed but with degraded data quality
 
 const PALETTE = [
   "red", "white", "blue", "darkblue", "lightblue", "green", "yellow",
-  "black", "orange", "brown", "purple", "pink", "gray",
+  "black", "orange", "brown", "tan", "purple", "pink", "gray",
 ];
 
 // Wikidata color QIDs -> palette slug. Canonical color entities verified
@@ -855,10 +855,15 @@ async function downloadAllThumbs(flags) {
 // Step 4: merge overrides and write flags.json.
 // ---------------------------------------------------------------------------
 
+// `reviews` only ever comes from overrides.json. Records are carried over from
+// the previous flags.json, so when an override no longer has `reviews` (an edit
+// invalidated the votes) the carried-over copy has to be dropped here.
 function mergeOverrides(flags, overrides) {
   return flags.map((f) => {
     const o = overrides[f.qid];
-    return o ? { ...f, ...o } : f;
+    const merged = { ...f, ...o };
+    if (!o?.reviews) delete merged.reviews;
+    return merged;
   });
 }
 
